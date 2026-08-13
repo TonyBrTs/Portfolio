@@ -20,14 +20,27 @@ export default function Footer({ nombre }: FooterProps) {
           © {new Date().getFullYear()} {nombre} — Designed with precision.
         </div>
         <div className="flex gap-8 text-sm font-medium">
-          <a href="#" className="hover:text-primary transition-colors italic">
-            Twitter
-          </a>
-          <a href="#" className="hover:text-primary transition-colors italic">
-            Dribbble
-          </a>
-          <a href="#" className="hover:text-primary transition-colors italic">
+          <a
+            href="https://github.com/TonyBrTs"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary transition-colors italic"
+          >
             GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/anthony-barrantes"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary transition-colors italic"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="mailto:brts2461@gmail.com"
+            className="hover:text-primary transition-colors italic"
+          >
+            Email
           </a>
         </div>
       </motion.div>

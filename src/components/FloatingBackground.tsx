@@ -31,8 +31,8 @@ export default function FloatingBackground() {
   const [figures, setFigures] = useState<Figure[]>([]);
 
   useEffect(() => {
-    // Generamos las figuras fuera del render cycle para evitar inconsistencias
-    const generatedFigures = [...Array(50)].map((_, i) => ({
+    // Generamos una cantidad moderada de figuras para evitar consumo excesivo de GPU/CPU
+    const generatedFigures = [...Array(18)].map((_, i) => ({
       id: i,
       size: Math.random() * 15 + 10,
       left: `${Math.random() * 100}%`,
@@ -62,12 +62,13 @@ export default function FloatingBackground() {
         return (
           <div
             key={fig.id}
-            className="absolute text-blue-600/15 animate-particle"
+            className="absolute text-blue-600/15 animate-particle transform-gpu will-change-transform"
             style={{ 
               width: fig.size, 
               height: fig.size, 
               left: fig.left, 
               top: fig.top,
+              contain: 'layout style paint',
               '--float-x': `${fig.floatX}px`,
               '--float-y': `${fig.floatY}px`,
               '--float-duration': `${fig.duration}s`,
