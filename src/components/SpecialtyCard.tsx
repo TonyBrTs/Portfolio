@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { getTechIcon } from '@/utils/techIcons';
 
 interface SpecialtyCardProps {
   title: string;
@@ -22,26 +23,35 @@ export default function SpecialtyCard({
         visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } }
       }}
       whileHover={{
-        y: -15,
+        y: -12,
         transition: { type: 'spring', stiffness: 300, damping: 20 },
       }}
-      className="bg-[#222] p-8 rounded-2xl border border-white/5 hover:border-primary/20 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group relative overflow-hidden shadow-sm hover:shadow-xl"
+      className="bg-[#121318]/90 backdrop-blur-md p-7 rounded-2xl border border-white/10 hover:border-primary/40 transition-all duration-300 group relative overflow-hidden shadow-lg hover:shadow-primary/10"
     >
-      <div className="mb-6 relative z-10">  
-        <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform ease-[cubic-bezier(0.34,1.56,0.64,1)]">
+      {/* Soft hover glow effect */}
+      <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl group-hover:bg-primary/20 transition-all duration-500 pointer-events-none" />
+
+      <div className="mb-6 relative z-10 flex items-center justify-between">  
+        <div className="w-12 h-12 bg-linear-to-br from-primary/20 to-purple-500/10 border border-primary/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
           {icon}
         </div>
+        <span className="text-[11px] font-mono text-white/30 group-hover:text-primary/70 transition-colors">
+          {tags.length} Tools
+        </span>
       </div>
-      <h3 className="text-xl font-bold text-white mb-4 group-hover:text-primary transition-colors">
+
+      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-primary transition-colors">
         {title}
       </h3>
-      <p className="text-white/60 text-sm leading-relaxed mb-6">{description}</p>
+      <p className="text-white/75 text-xs md:text-sm leading-relaxed mb-6 font-normal">{description}</p>
+      
       <div className="flex flex-wrap gap-2">
         {tags.map((tag: string) => (
           <span
             key={tag}
-            className="font-mono text-[10px] bg-white/5 text-white/80 px-2 py-1 rounded"
+            className="inline-flex items-center gap-1.5 font-mono text-[11px] bg-white/5 group-hover:bg-white/10 text-white/90 px-2.5 py-1.5 rounded-lg border border-white/10 group-hover:border-primary/30 transition-all duration-300"
           >
+            {getTechIcon(tag)}
             {tag}
           </span>
         ))}

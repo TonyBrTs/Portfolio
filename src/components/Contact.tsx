@@ -65,144 +65,61 @@ export default function Contact({ nombre }: { nombre: string }) {
           </motion.h2>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          {/* Info Side */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+        <div className="max-w-4xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+          {/* Email Direct Card */}
+          <motion.a
+            href="mailto:brts2461@gmail.com"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="lg:col-span-5 space-y-8"
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="group flex flex-col justify-between p-8 rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-blue-500/50 hover:bg-white/10 transition-all duration-300 relative overflow-hidden"
           >
-            <p className="text-slate-400 text-lg leading-relaxed">
-              Have a project in mind, a opportunity to discuss, or just want to connect? Feel free to reach out directly or send a message.
-            </p>
-
-            <div className="space-y-6 pt-4">
-              <a
-                href="mailto:brts2461@gmail.com"
-                className="group flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-blue-500/50 hover:bg-white/10 transition-all"
-              >
-                <div className="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center group-hover:scale-110 transition-transform">
-                  <Mail size={22} />
-                </div>
-                <div>
-                  <div className="text-xs text-slate-400 font-mono">Email</div>
-                  <div className="text-white font-semibold flex items-center gap-1 group-hover:text-blue-400 transition-colors">
-                    Send an Email <ArrowUpRight size={16} />
-                  </div>
-                </div>
-              </a>
-
-              <div className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10">
-                <div className="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center">
-                  <MapPin size={22} />
-                </div>
-                <div>
-                  <div className="text-xs text-slate-400 font-mono">Location</div>
-                  <div className="text-white font-semibold">Remote / Worldwide</div>
-                </div>
+            <div className="w-14 h-14 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <Mail size={26} />
+            </div>
+            <div>
+              <div className="text-xs text-slate-400 font-mono uppercase tracking-wider mb-1">Direct Email</div>
+              <div className="text-xl font-bold text-white group-hover:text-blue-400 transition-colors flex items-center justify-between">
+                brts2461@gmail.com <ArrowUpRight size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </div>
             </div>
+          </motion.a>
 
-            {/* Quick Links */}
-            <div className="pt-6">
-              <div className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-4">Connect</div>
-              <div className="flex flex-wrap gap-4">
+          {/* Social / Network Card */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="flex flex-col justify-between p-8 rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 relative overflow-hidden"
+          >
+            <div>
+              <div className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-4">Professional Networks</div>
+              <div className="space-y-3">
                 {[
-                  { icon: <Github size={20} />, label: 'GitHub', href: 'https://github.com/TonyBrTs' },
-                  { icon: <Linkedin size={20} />, label: 'LinkedIn', href: 'https://www.linkedin.com/in/anthony-barrantes' },
-                  { icon: <MessageSquare size={20} />, label: 'WhatsApp', href: 'https://wa.me' },
+                  { icon: <Github size={20} />, label: 'GitHub', sub: 'TonyBrTs', href: 'https://github.com/TonyBrTs' },
+                  { icon: <Linkedin size={20} />, label: 'LinkedIn', sub: 'anthony-barrantes', href: 'https://www.linkedin.com/in/anthony-barrantes' },
                 ].map((social) => (
                   <a
                     key={social.label}
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-3.5 rounded-xl bg-white/5 border border-white/10 text-slate-300 hover:text-white hover:border-blue-500/50 hover:bg-blue-500/10 transition-all flex items-center gap-2 text-sm font-medium"
+                    className="p-3.5 rounded-2xl bg-white/5 border border-white/5 text-slate-300 hover:text-white hover:border-blue-500/40 hover:bg-blue-500/10 transition-all flex items-center justify-between group"
                   >
-                    {social.icon}
-                    <span>{social.label}</span>
+                    <div className="flex items-center gap-3">
+                      <div className="text-blue-400">{social.icon}</div>
+                      <div>
+                        <div className="text-sm font-semibold text-white">{social.label}</div>
+                        <div className="text-xs text-slate-400 font-mono">{social.sub}</div>
+                      </div>
+                    </div>
+                    <ArrowUpRight size={16} className="text-slate-500 group-hover:text-blue-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                   </a>
                 ))}
               </div>
             </div>
-          </motion.div>
-
-          {/* Form Side */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="lg:col-span-7 bg-white/5 backdrop-blur-xl border border-white/10 p-8 md:p-10 rounded-3xl relative"
-          >
-            {submitted ? (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                className="py-16 text-center flex flex-col items-center justify-center space-y-4"
-              >
-                <CheckCircle2 size={56} className="text-green-400 animate-bounce" />
-                <h3 className="text-2xl font-bold text-white">Message Sent Successfully!</h3>
-                <p className="text-slate-400 text-sm max-w-sm">
-                  Thank you for reaching out. I will get back to you as soon as possible.
-                </p>
-              </motion.div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">
-                      Your Name
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      placeholder="John Doe"
-                      value={formData.name}
-                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all text-sm"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">
-                      Your Email
-                    </label>
-                    <input
-                      type="email"
-                      required
-                      placeholder="john@example.com"
-                      value={formData.email}
-                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all text-sm"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label className="block text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">
-                    Message
-                  </label>
-                  <textarea
-                    required
-                    rows={5}
-                    placeholder="Tell me about your project or opportunity..."
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all text-sm resize-none"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="w-full bg-linear-to-r from-blue-600 to-purple-600 text-white font-bold py-4 rounded-xl hover:opacity-95 transition-all flex items-center justify-center gap-2 group cursor-pointer shadow-lg shadow-blue-500/20"
-                >
-                  Send Message <Send size={18} className="group-hover:translate-x-1 transition-transform" />
-                </button>
-              </form>
-            )}
           </motion.div>
         </div>
       </div>
