@@ -27,15 +27,16 @@ export default function Contact({ nombre }: { nombre: string }) {
       className="min-h-screen flex flex-col justify-between relative overflow-hidden bg-[#0a0a0b] text-white z-0 pt-24"
     >
       {/* Background Glow Effects */}
-      <div className="absolute inset-0 z-0 pointer-events-none text-white overflow-hidden">
-        <div className="absolute -top-[10%] -left-[10%] w-[60%] h-[60%] bg-blue-600/20 rounded-full blur-[160px] animate-pulse mix-blend-screen" />
-        <div className="absolute top-[20%] -right-[10%] w-[55%] h-[55%] bg-purple-600/20 rounded-full blur-[160px] mix-blend-screen" />
-        <div className="absolute -bottom-[15%] left-[15%] w-[45%] h-[45%] bg-blue-500/20 rounded-full blur-[120px] mix-blend-screen" />
+      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+        <div className="absolute top-[-10%] left-[-15%] w-[85%] md:w-[55%] h-[40%] md:h-[55%] bg-blue-600/35 md:bg-blue-600/30 rounded-full blur-[70px] md:blur-[140px] pointer-events-none transform-gpu" />
+        <div className="absolute top-[25%] right-[-15%] w-[80%] md:w-[50%] h-[40%] md:h-[50%] bg-purple-600/35 md:bg-purple-600/30 rounded-full blur-[70px] md:blur-[140px] pointer-events-none transform-gpu" />
+        <div className="absolute bottom-[-10%] left-[10%] w-[75%] md:w-[45%] h-[35%] md:h-[45%] bg-indigo-500/30 md:bg-indigo-500/25 rounded-full blur-[70px] md:blur-[140px] pointer-events-none transform-gpu" />
+
         <div
-          className="absolute inset-0 opacity-[0.03]"
+          className="absolute inset-0 opacity-[0.04]"
           style={{
             backgroundImage:
-              'radial-gradient(circle at 1px 1px, rgba(255,255,255,0.1) 1.5px, transparent 0)',
+              'radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1.5px, transparent 0)',
             backgroundSize: '48px 48px',
           }}
         />

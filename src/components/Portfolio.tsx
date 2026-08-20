@@ -12,17 +12,9 @@ export default function Portfolio() {
       className="min-h-screen w-full py-28 px-6 md:px-24 bg-transparent relative overflow-hidden flex flex-col justify-center"
     >
       {/* Background ambient lighting */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <motion.div
-          animate={{ scale: [1, 1.15, 1], opacity: [0.15, 0.25, 0.15] }}
-          transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
-          className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[160px]"
-        />
-        <motion.div
-          animate={{ scale: [1, 1.2, 1], opacity: [0.1, 0.2, 0.1] }}
-          transition={{ duration: 15, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
-          className="absolute bottom-10 right-10 w-[500px] h-[500px] bg-purple-600/15 rounded-full blur-[140px]"
-        />
+      <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-500/20 rounded-full blur-[140px] pointer-events-none transform-gpu animate-pulse-blur" style={{ '--base-opacity': '0.2', '--pulse-duration': '14s' } as React.CSSProperties} />
+        <div className="absolute bottom-10 right-10 w-[500px] h-[500px] bg-purple-500/20 rounded-full blur-[140px] pointer-events-none transform-gpu animate-pulse-blur" style={{ '--base-opacity': '0.18', '--pulse-duration': '16s', '--pulse-delay': '3s' } as React.CSSProperties} />
       </div>
 
       <div className="max-w-7xl mx-auto w-full relative z-10">

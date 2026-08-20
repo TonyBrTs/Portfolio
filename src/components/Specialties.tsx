@@ -20,10 +20,11 @@ export default function Specialties() {
           }}
         />
 
-        <div className="absolute -top-[10%] -left-[10%] w-[60%] h-[60%] bg-primary/30 rounded-full blur-[160px] animate-pulse mix-blend-screen" />
-        <div className="absolute top-[20%] -right-[10%] w-[55%] h-[55%] bg-purple-500/20 rounded-full blur-[160px] mix-blend-screen" />
-        <div className="absolute -bottom-[15%] left-[15%] w-[45%] h-[45%] bg-blue-400/20 rounded-full blur-[120px] mix-blend-screen" />
-
+        <div className="hidden md:block">
+          <div className="absolute -top-[10%] -left-[10%] w-[60%] h-[60%] bg-primary/30 rounded-full blur-[160px] animate-pulse mix-blend-screen" />
+          <div className="absolute top-[20%] -right-[10%] w-[55%] h-[55%] bg-purple-500/20 rounded-full blur-[160px] mix-blend-screen" />
+          <div className="absolute -bottom-[15%] left-[15%] w-[45%] h-[45%] bg-blue-400/20 rounded-full blur-[120px] mix-blend-screen" />
+        </div>
       </div>
 
       <div className="max-w-7xl mx-auto relative z-10 w-full">

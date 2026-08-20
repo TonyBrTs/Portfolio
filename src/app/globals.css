@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 :root {
-  --background: #f5f7fa;
+  --background: #f4f7fb;
   --foreground: #1a1a1a;
   --primary: #0066ff;
   --primary-glow: rgba(0, 102, 255, 0.15);
@@ -42,6 +42,12 @@ body::before {
   filter: contrast(120%) brightness(120%);
 }
 
+@media (max-width: 767px) {
+  body::before {
+    display: none;
+  }
+}
+
 body::after {
   content: '';
   position: fixed;
@@ -49,7 +55,11 @@ body::after {
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at 50% 50%, transparent, rgba(0, 102, 255, 0.02));
+  background: 
+    radial-gradient(circle at 10% 15%, rgba(59, 130, 246, 0.18) 0%, transparent 55%),
+    radial-gradient(circle at 90% 45%, rgba(168, 85, 247, 0.16) 0%, transparent 55%),
+    radial-gradient(circle at 30% 85%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 90%, rgba(14, 165, 233, 0.14) 0%, transparent 50%);
   pointer-events: none;
   z-index: -1;
 }
