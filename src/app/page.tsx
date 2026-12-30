@@ -10,16 +10,14 @@ export default function Home() {
   const nombre = 'Anthony Barrantes Alfaro';
 
   return (
-    <main className="bg-transparent selection:bg-primary/20">
+    <main className="bg-background text-foreground">
       <ScrollIndicator />
       <Navbar />
 
       <Hero nombre={nombre} />
       <About />
       <Specialties />
-
       <Portfolio />
-
       <Contact nombre={nombre} />
     </main>
   );

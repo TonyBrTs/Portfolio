@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="fe_linear_gradient_1" x1="18" y1="22" x2="90" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182133"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="fe_linear_gradient_2" x1="18" y1="22" x2="90" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.45" stop-color="#7a99ff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fe_linear_gradient_3" x1="34" y1="48" x2="110" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182133" stop-opacity="0.64"/>
+      <stop offset="1" stop-color="#111827" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="fe_linear_gradient_4" x1="34" y1="48" x2="110" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7a99ff" stop-opacity="0.34"/>
+      <stop offset="0.48" stop-color="#315efb" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#315efb" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="fe_linear_gradient_5" x1="34" y1="48" x2="86" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fe_linear_gradient_6" x1="34" y1="48" x2="110" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fe_linear_gradient_7" x1="42" y1="70" x2="66" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4a74ff"/>
+      <stop offset="1" stop-color="#315efb"/>
+    </linearGradient>
+  </defs>
+  <title>icon_frontend.svg</title>
+  <g id="layer_base">
+    <path d="M30 22 L78 22 C84.63 22 90 27.37 90 34 L90 64 C90 70.63 84.63 76 78 76 L30 76 C23.37 76 18 70.63 18 64 L18 34 C18 27.37 23.37 22 30 22 Z" fill="url(#fe_linear_gradient_1)" stroke="#273247" stroke-width="1.25"/>
+    <path d="M30 22.75 L78 22.75 C84.21 22.75 89.25 27.79 89.25 34 L89.25 64 C89.25 70.21 84.21 75.25 78 75.25 L30 75.25 C23.79 75.25 18.75 70.21 18.75 64 L18.75 34 C18.75 27.79 23.79 22.75 30 22.75 Z" fill="none" stroke="url(#fe_linear_gradient_2)" stroke-width="1.25"/>
+    <line x1="25" y1="35" x2="83" y2="35" fill="none" stroke="#273247" stroke-opacity="0.8"/>
+    <circle cx="27" cy="29" r="1.75" fill="#273247"/>
+    <circle cx="33.5" cy="29" r="1.75" fill="#273247"/>
+    <path d="M28 42 L46 42 C47.1 42 48 42.9 48 44 L48 44 C48 45.1 47.1 46 46 46 L28 46 C26.9 46 26 45.1 26 44 L26 44 C26 42.9 26.9 42 28 42 Z" fill="#273247" fill-opacity="0.75"/>
+    <path d="M28 50 L40 50 C41.1 50 42 50.9 42 52 L42 52 C42 53.1 41.1 54 40 54 L28 54 C26.9 54 26 53.1 26 52 L26 52 C26 50.9 26.9 50 28 50 Z" fill="#273247" fill-opacity="0.45"/>
+  </g>
+  <g id="layer_glass">
+    <path d="M46 48 L98 48 C104.63 48 110 53.37 110 60 L110 92 C110 98.63 104.63 104 98 104 L46 104 C39.37 104 34 98.63 34 92 L34 60 C34 53.37 39.37 48 46 48 Z" fill="url(#fe_linear_gradient_3)"/>
+    <path d="M46 48 L98 48 C104.63 48 110 53.37 110 60 L110 92 C110 98.63 104.63 104 98 104 L46 104 C39.37 104 34 98.63 34 92 L34 60 C34 53.37 39.37 48 46 48 Z" fill="url(#fe_linear_gradient_4)"/>
+    <path d="M46 48 L98 48 C104.63 48 110 53.37 110 60 L110 92 C110 98.63 104.63 104 98 104 L46 104 C39.37 104 34 98.63 34 92 L34 60 C34 53.37 39.37 48 46 48 Z" fill="url(#fe_linear_gradient_5)"/>
+    <path d="M46 48 L98 48 C104.63 48 110 53.37 110 60 L110 92 C110 98.63 104.63 104 98 104 L46 104 C39.37 104 34 98.63 34 92 L34 60 C34 53.37 39.37 48 46 48 Z" fill="none" stroke="#315efb" stroke-opacity="0.42"/>
+  </g>
+  <g id="layer_specular">
+    <path d="M46 48.75 L98 48.75 C104.21 48.75 109.25 53.79 109.25 60 L109.25 92 C109.25 98.21 104.21 103.25 98 103.25 L46 103.25 C39.79 103.25 34.75 98.21 34.75 92 L34.75 60 C34.75 53.79 39.79 48.75 46 48.75 Z" fill="none" stroke="url(#fe_linear_gradient_6)" stroke-width="1.5"/>
+  </g>
+  <g id="layer_accent">
+    <circle cx="44" cy="57" r="2.1" fill="#7a99ff"/>
+    <circle cx="51.5" cy="57" r="2.1" fill="#ffffff" fill-opacity="0.5"/>
+    <line x1="40" y1="63.5" x2="104" y2="63.5" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <path d="M47 70 L61 70 C63.76 70 66 72.24 66 75 L66 90 C66 92.76 63.76 95 61 95 L47 95 C44.24 95 42 92.76 42 90 L42 75 C42 72.24 44.24 70 47 70 Z" fill="url(#fe_linear_gradient_7)"/>
+    <path d="M47 70.6 L61 70.6 C62.17 70.6 63.29 71.06 64.11 71.89 C64.94 72.71 65.4 73.83 65.4 75 L65.4 90 C65.4 91.17 64.94 92.29 64.11 93.11 C63.29 93.94 62.17 94.4 61 94.4 L47 94.4 C45.83 94.4 44.71 93.94 43.89 93.11 C43.06 92.29 42.6 91.17 42.6 90 L42.6 75 C42.6 73.83 43.06 72.71 43.89 71.89 C44.71 71.06 45.83 70.6 47 70.6 Z" fill="none" stroke="#7a99ff" stroke-opacity="0.55"/>
+    <line x1="73" y1="77.5" x2="100" y2="77.5" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="73" y1="87.5" x2="93" y2="87.5" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

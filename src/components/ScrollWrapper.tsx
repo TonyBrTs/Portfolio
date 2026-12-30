@@ -1,121 +1,98 @@
 'use client';
 
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpFromDot } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { useActiveSection } from '@/hooks/useActiveSection';
+import { motionConfig } from '@/lib/motionConfig';
 
-export default function ScrollToTopPremium() {
-  const [activeSection, setActiveSection] = useState('hero');
+export default function ScrollWrapper() {
+  const { isDarkBg } = useActiveSection();
   const [progress, setProgress] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
+  const [isFooterVisible, setIsFooterVisible] = useState(false);
 
-  const size = 64;
-  const radius = 26;
-  const stroke = 4;
-
+  const size = 48;
+  const radius = 22;
+  const stroke = 1.75;
   const circumference = 2 * Math.PI * radius;
   const offset = circumference - (progress / 100) * circumference;
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
-        });
-      },
-      { threshold: 0.5 },
-    );
-
-    const sectionIds = ['hero', 'about', 'skills', 'portfolio', 'contact'];
-
-    sectionIds.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-
     const handleScroll = () => {
       const scrollTop = window.scrollY;
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
 
-      setProgress((scrollTop / docHeight) * 100);
+      setProgress(pct);
       setIsVisible(scrollTop > 400);
     };
 
-    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    const footerEl = document.getElementById('footer');
+    let footerObserver: IntersectionObserver | null = null;
+    if (footerEl) {
+      footerObserver = new IntersectionObserver(
+        ([entry]) => {
+          setIsFooterVisible(entry.isIntersecting);
+        },
+        { threshold: 0.1 },
+      );
+      footerObserver.observe(footerEl);
+    }
 
     return () => {
-      observer.disconnect();
       window.removeEventListener('scroll', handleScroll);
+      footerObserver?.disconnect();
     };
   }, []);
 
-  const isDarkBg = activeSection === 'skills' || activeSection === 'contact';
+  const showButton = isVisible && !isFooterVisible;
 
   return (
     <AnimatePresence>
-      {isVisible && (
+      {showButton && (
         <motion.div
-          className="fixed bottom-10 right-10 z-50"
-          initial={{ opacity: 0, scale: 0.85, y: 20 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.85, y: 20 }}
+          className="fixed bottom-6 right-6 z-50"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 12 }}
+          transition={{ duration: motionConfig.duration.fast, ease: motionConfig.easing }}
         >
           <button
+            type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="relative flex items-center justify-center rounded-full cursor-pointer group outline-none"
+            aria-label="Back to top"
             style={{ width: size, height: size }}
+            className={`relative flex items-center justify-center rounded-full border cursor-pointer transition-all duration-200 hover:scale-[1.03] ${
+              isDarkBg
+                ? 'bg-dark-surface border-dark-border text-white hover:border-accent-blue-dark shadow-[0_6px_20px_rgba(0,0,0,0.3)]'
+                : 'bg-surface border-border-light text-foreground hover:border-primary shadow-[0_6px_20px_rgba(21,23,29,0.08)]'
+            }`}
           >
-            <div
-              className={`absolute inset-0 rounded-full transition-all duration-300
-              ${
-                isDarkBg
-                  ? 'bg-neutral-900 shadow-[6px_6px_14px_rgba(0,0,0,0.6),-6px_-6px_14px_rgba(255,255,255,0.03)]'
-                  : 'bg-white shadow-[6px_6px_14px_rgba(0,0,0,0.12),-6px_-6px_14px_rgba(255,255,255,0.9)]'
-              }
-              group-hover:scale-105`}
-            />
-
-            <svg width={size} height={size} className="absolute -rotate-90">
-              <defs>
-                <linearGradient id="scrollGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#3b82f6" />
-                  <stop offset="100%" stopColor="#8b5cf6" />
-                </linearGradient>
-              </defs>
-
+            <svg
+              width={size}
+              height={size}
+              className="absolute inset-0 -rotate-90 pointer-events-none"
+              aria-hidden="true"
+            >
               <circle
                 cx={size / 2}
                 cy={size / 2}
                 r={radius}
                 fill="none"
-                stroke={isDarkBg ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.08)'}
-                strokeWidth={stroke}
-              />
-
-              <motion.circle
-                cx={size / 2}
-                cy={size / 2}
-                r={radius}
-                fill="none"
-                stroke="url(#scrollGradient)"
+                stroke={isDarkBg ? '#7A99FF' : '#315EFB'}
                 strokeWidth={stroke}
                 strokeDasharray={circumference}
-                animate={{ strokeDashoffset: offset }}
+                strokeDashoffset={offset}
                 strokeLinecap="round"
-                transition={{ duration: 0.2 }}
+                className="transition-[stroke-dashoffset] duration-150 ease-out"
               />
             </svg>
 
-            <div className="absolute inset-0 flex items-center justify-center z-20">
-              <ArrowUpFromDot
-                size={26}
-                strokeWidth={2}
-                className={`transition-transform duration-300 group-hover:scale-110 
-                ${isDarkBg ? 'text-white' : 'text-gray-900'}`}
-              />
-            </div>
+            <ArrowUp size={18} strokeWidth={2} aria-hidden="true" className="relative z-10" />
           </button>
         </motion.div>
       )}

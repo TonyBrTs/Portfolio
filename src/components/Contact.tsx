@@ -1,127 +1,102 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Mail, MapPin, Send, CheckCircle2, ArrowUpRight, Github, Linkedin, MessageSquare } from 'lucide-react';
-import { useState } from 'react';
+import { ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
 import Footer from '@/components/Footer';
+import { CONTACT_INFO } from '@/data/navigation';
+import { motionConfig } from '@/lib/motionConfig';
 
 export default function Contact({ nombre }: { nombre: string }) {
-  const [submitted, setSubmitted] = useState(false);
-  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formData.name || !formData.email || !formData.message) return;
-    
-    // Simulación de envío exitoso
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({ name: '', email: '', message: '' });
-    }, 4000);
-  };
-
   return (
-    <section
-      id="contact"
-      className="min-h-screen flex flex-col justify-between relative overflow-hidden bg-[#0a0a0b] text-white z-0 pt-24"
-    >
-      {/* Background Glow Effects */}
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-[-10%] left-[-15%] w-[85%] md:w-[55%] h-[40%] md:h-[55%] bg-blue-600/35 md:bg-blue-600/30 rounded-full blur-[70px] md:blur-[140px] pointer-events-none transform-gpu" />
-        <div className="absolute top-[25%] right-[-15%] w-[80%] md:w-[50%] h-[40%] md:h-[50%] bg-purple-600/35 md:bg-purple-600/30 rounded-full blur-[70px] md:blur-[140px] pointer-events-none transform-gpu" />
-        <div className="absolute bottom-[-10%] left-[10%] w-[75%] md:w-[45%] h-[35%] md:h-[45%] bg-indigo-500/30 md:bg-indigo-500/25 rounded-full blur-[70px] md:blur-[140px] pointer-events-none transform-gpu" />
-
-        <div
-          className="absolute inset-0 opacity-[0.04]"
-          style={{
-            backgroundImage:
-              'radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1.5px, transparent 0)',
-            backgroundSize: '48px 48px',
-          }}
-        />
+    <section id="contact" className="relative w-full bg-dark text-white overflow-hidden">
+      {/* Localized Electric Blue -> Violet ambient wash & abstract geometric motif */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 right-[-8%] w-[560px] h-[560px] rounded-full opacity-[0.22] blur-3xl"
+        style={{
+          background: 'radial-gradient(circle, #315efb 0%, #7957f5 50%, transparent 74%)',
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none hidden lg:block absolute right-[6%] top-1/2 -translate-y-1/2 w-[360px] h-[360px]"
+      >
+        <div className="absolute inset-0 rounded-full border border-accent-blue-dark/20" />
+        <div className="absolute inset-8 rounded-full border border-accent-violet-dark/25 border-dashed" />
+        <div className="absolute inset-16 rounded-full border border-accent-cyan-dark/25 bg-gradient-to-br from-primary/15 via-violet/12 to-cyan/10" />
+        <span className="absolute top-6 right-14 w-2.5 h-2.5 rounded-full bg-coral shadow-[0_0_14px_rgba(255,128,102,0.5)]" />
+        <span className="absolute bottom-12 left-8 w-2 h-2 rounded-full bg-accent-cyan-dark" />
       </div>
 
-      <div className="flex-1 max-w-7xl mx-auto w-full px-6 md:px-24 relative z-10 flex flex-col justify-center py-12">
-        {/* Header */}
-        <div className="mb-16">
-          <motion.span
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-xs font-mono font-semibold uppercase tracking-widest text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20"
-          >
-            Get In Touch
-          </motion.span>
+      <div className="section-container relative z-10 pt-24 pb-20 md:pt-32 md:pb-24 lg:pt-36 lg:pb-28">
+        <motion.div
+          initial={motionConfig.reveal.initial}
+          whileInView={motionConfig.reveal.whileInView}
+          viewport={motionConfig.viewport}
+          transition={{ duration: motionConfig.duration.slow, ease: motionConfig.easing }}
+          className="max-w-3xl"
+        >
+          <p className="inline-flex items-center gap-2.5 font-mono text-[11px] sm:text-xs font-medium uppercase tracking-[0.18em] text-accent-cyan-dark mb-5">
+            <span className="w-1.5 h-1.5 rounded-full bg-coral" aria-hidden="true" />
+            <span>05 / Get In Touch</span>
+          </p>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl md:text-6xl font-bold bg-linear-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent mt-4 leading-normal pb-2"
-          >
-            Let&apos;s build something <span className="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent pb-2 inline-block">extraordinary</span> together.
-          </motion.h2>
-        </div>
+          <h2 className="text-[40px] sm:text-[52px] lg:text-[68px] font-semibold tracking-[-0.05em] leading-[1.03] text-white mb-5">
+            Have a project{' '}
+            <span className="bg-gradient-to-r from-accent-blue-dark via-accent-violet-dark to-accent-cyan-dark bg-clip-text text-transparent">
+              in mind?
+            </span>
+          </h2>
 
-        <div className="max-w-4xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-          {/* Email Direct Card */}
-          <motion.a
-            href="mailto:brts2461@gmail.com"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="group flex flex-col justify-between p-8 rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-blue-500/50 hover:bg-white/10 transition-all duration-300 relative overflow-hidden"
-          >
-            <div className="w-14 h-14 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-              <Mail size={26} />
-            </div>
-            <div>
-              <div className="text-xs text-slate-400 font-mono uppercase tracking-wider mb-1">Direct Email</div>
-              <div className="text-xl font-bold text-white group-hover:text-blue-400 transition-colors flex items-center justify-between">
-                brts2461@gmail.com <ArrowUpRight size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-              </div>
-            </div>
-          </motion.a>
+          <p className="text-[17px] sm:text-[20px] text-dark-muted leading-[1.6] mb-10 max-w-xl">
+            Let&apos;s build something meaningful together.
+          </p>
 
-          {/* Social / Network Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="flex flex-col justify-between p-8 rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 relative overflow-hidden"
-          >
-            <div>
-              <div className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-4">Professional Networks</div>
-              <div className="space-y-3">
-                {[
-                  { icon: <Github size={20} />, label: 'GitHub', sub: 'TonyBrTs', href: 'https://github.com/TonyBrTs' },
-                  { icon: <Linkedin size={20} />, label: 'LinkedIn', sub: 'anthony-barrantes', href: 'https://www.linkedin.com/in/anthony-barrantes' },
-                ].map((social) => (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-3.5 rounded-2xl bg-white/5 border border-white/5 text-slate-300 hover:text-white hover:border-blue-500/40 hover:bg-blue-500/10 transition-all flex items-center justify-between group"
-                  >
-                    <div className="flex items-center gap-3">
-                      <div className="text-blue-400">{social.icon}</div>
-                      <div>
-                        <div className="text-sm font-semibold text-white">{social.label}</div>
-                        <div className="text-xs text-slate-400 font-mono">{social.sub}</div>
-                      </div>
-                    </div>
-                    <ArrowUpRight size={16} className="text-slate-500 group-hover:text-blue-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-                  </a>
-                ))}
-              </div>
-            </div>
-          </motion.div>
-        </div>
+          <div className="flex flex-col sm:flex-row sm:items-center flex-wrap gap-3.5">
+            <a
+              href={`mailto:${CONTACT_INFO.email}`}
+              className="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-primary hover:bg-primary-hover text-white text-[15px] font-medium shadow-[0_12px_28px_rgba(49,94,251,0.34)] transition-all duration-200 hover:-translate-y-0.5 group"
+            >
+              <Mail size={17} aria-hidden="true" />
+              <span>{CONTACT_INFO.email}</span>
+              <ArrowUpRight
+                size={16}
+                aria-hidden="true"
+                className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </a>
+
+            <a
+              href={CONTACT_INFO.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-dark-surface border border-dark-border hover:border-accent-blue-dark text-white text-[14px] font-medium transition-all duration-200 hover:-translate-y-0.5 group"
+            >
+              <Github size={16} aria-hidden="true" className="text-accent-blue-dark" />
+              <span>GitHub</span>
+              <ArrowUpRight
+                size={15}
+                aria-hidden="true"
+                className="text-dark-muted group-hover:text-white transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </a>
+
+            <a
+              href={CONTACT_INFO.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-dark-surface border border-dark-border hover:border-accent-violet-dark text-white text-[14px] font-medium transition-all duration-200 hover:-translate-y-0.5 group"
+            >
+              <Linkedin size={16} aria-hidden="true" className="text-accent-violet-dark" />
+              <span>LinkedIn</span>
+              <ArrowUpRight
+                size={15}
+                aria-hidden="true"
+                className="text-dark-muted group-hover:text-white transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </a>
+          </div>
+        </motion.div>
       </div>
 
       <Footer nombre={nombre} />

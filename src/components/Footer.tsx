@@ -1,6 +1,7 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { ArrowUp } from 'lucide-react';
+import { CONTACT_INFO } from '@/data/navigation';
 
 interface FooterProps {
   nombre: string;
@@ -8,42 +9,48 @@ interface FooterProps {
 
 export default function Footer({ nombre }: FooterProps) {
   return (
-    <footer id="footer" className="py-12 border-t border-t-gray-500 bg-linear-to-r from-primary to-purple-500 bg-clip-text px-6">
-      <motion.div 
-        initial={{ opacity: 0, y: 10 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6, delay: 0.2 }}
-        className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8"
-      >
-        <div className="text-white text-sm font-mono italic">
-          © {new Date().getFullYear()} {nombre} — Designed with precision.
+    <footer id="footer" className="relative z-10 border-t border-dark-border bg-dark/90">
+      <div className="section-container py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3">
+          <span className="text-[14px] font-semibold tracking-[-0.03em] text-white">
+            {nombre}
+            <span className="text-accent-blue-dark">.</span>
+          </span>
+          <span className="hidden sm:inline text-dark-border" aria-hidden="true">
+            /
+          </span>
+          <span className="font-mono text-[12px] text-dark-muted">
+            © {new Date().getFullYear()} · Engineered with precision.
+          </span>
         </div>
-        <div className="flex gap-8 text-sm font-medium">
+
+        <div className="flex items-center gap-6 text-[13px] font-medium text-dark-muted">
           <a
-            href="https://github.com/TonyBrTs"
+            href={CONTACT_INFO.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-primary transition-colors italic"
+            className="hover:text-white transition-colors duration-200"
           >
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/anthony-barrantes"
+            href={CONTACT_INFO.linkedinUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-primary transition-colors italic"
+            className="hover:text-white transition-colors duration-200"
           >
             LinkedIn
           </a>
-          <a
-            href="mailto:brts2461@gmail.com"
-            className="hover:text-primary transition-colors italic"
+          <button
+            type="button"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="cursor-pointer inline-flex items-center gap-1.5 text-accent-cyan-dark hover:text-white transition-colors duration-200"
           >
-            Email
-          </a>
+            <span>Top</span>
+            <ArrowUp size={14} aria-hidden="true" />
+          </button>
         </div>
-      </motion.div>
+      </div>
     </footer>
   );
 }

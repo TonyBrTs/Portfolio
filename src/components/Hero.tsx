@@ -1,140 +1,181 @@
 'use client';
 
-import { motion, Variants } from 'framer-motion';
-import { Download } from 'lucide-react';
-import { useEffect, useState } from 'react';
-import { DotLottiePlayer } from '@dotlottie/react-player';
+import { motion } from 'framer-motion';
+import { ArrowDownRight, Download } from 'lucide-react';
+import HeroVisual from '@/components/HeroVisual';
+import { CONTACT_INFO } from '@/data/navigation';
+import { motionConfig } from '@/lib/motionConfig';
 
 interface HeroProps {
   nombre: string;
 }
 
 export default function Hero({ nombre }: HeroProps) {
-  const [mounted, setMounted] = useState(false);
+  const nameParts = nombre.trim().split(/\s+/);
+  const firstName = nameParts[0] ?? 'Anthony';
+  const lastName = nameParts[1] ?? 'Barrantes';
 
-  useEffect(() => {
-    const handle = requestAnimationFrame(() => {
-      setMounted(true);
-    });
-    return () => cancelAnimationFrame(handle);
-  }, []);
-
-  const containerVariants: Variants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 0.3,
-      },
-    },
-  };
-
-  const itemVariants: Variants = {
-    hidden: { y: 20, opacity: 0 },
-    visible: {
-      y: 0,
-      opacity: 1,
-      transition: { duration: 0.8, ease: 'easeOut' },
-    },
+  const scrollToPortfolio = () => {
+    const elem = document.getElementById('portfolio');
+    if (elem) elem.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
     <section
       id="hero"
-      className="relative min-h-screen w-full overflow-hidden font-sans bg-transparent flex flex-col"
+      className="relative w-full bg-background text-foreground pt-28 pb-20 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 overflow-hidden"
     >
+      {/* Controlled ambient color halos on Warm Canvas */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 -right-20 w-[560px] h-[560px] rounded-full blur-3xl"
+        style={{
+          opacity: 0.14,
+          background: 'radial-gradient(circle, #315efb 0%, #7957f5 50%, transparent 74%)',
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-28 -left-24 w-[460px] h-[460px] rounded-full blur-3xl"
+        style={{
+          opacity: 0.1,
+          background: 'radial-gradient(circle, #7957f5 0%, #08b9d6 55%, transparent 76%)',
+        }}
+      />
 
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-24 pt-32 pb-12">
-        <motion.div
-          variants={itemVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-        >
-          <p className="font-mono text-[10px] md:text-xs text-blue-700 uppercase tracking-[0.4em] font-bold bg-linear-to-r from-blue-700 to-purple-600 bg-clip-text">
-            Software Engineer Portfolio
-          </p>
-        </motion.div>
-
-        <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-12 items-center w-full mt-8">
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: false, amount: 0.1 }}
-          >
-            <motion.h1
-              variants={itemVariants}
-              className="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight text-slate-950 mb-6 tracking-tight"
+      <div className="section-container relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-10 lg:gap-12 items-center">
+          {/* Left Column: Editorial Introduction */}
+          <div>
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: motionConfig.duration.normal, ease: motionConfig.easing }}
+              className="flex flex-wrap items-center gap-3 mb-7"
             >
-              Hi, I&apos;m{' '}
-              <span className="bg-linear-to-r from-blue-700 to-purple-600 bg-clip-text text-transparent iridescent-shimmer">
-                {nombre}
+              <span className="inline-flex items-center gap-2 font-mono text-[11px] sm:text-xs font-medium uppercase tracking-[0.2em] text-primary">
+                <span className="w-2 h-2 rounded-full bg-primary" aria-hidden="true" />
+                <span>Software Engineer</span>
               </span>
-              .
-            </motion.h1>
-            
-            <motion.p
-              variants={itemVariants}
-              className="text-lg md:text-xl text-slate-700 font-medium leading-relaxed max-w-md mb-8"
+              <span className="text-border-light" aria-hidden="true">
+                /
+              </span>
+              <span className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.18em] text-muted">
+                Costa Rica
+              </span>
+            </motion.div>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: motionConfig.duration.slow,
+                delay: 0.06,
+                ease: motionConfig.easing,
+              }}
+              className="text-[50px] sm:text-[68px] lg:text-[88px] xl:text-[104px] font-semibold tracking-[-0.055em] leading-[0.94] text-foreground mb-7"
             >
-              I transform complex logic into high-impact digital experiences through clean code and
-              modern architecture.
+              {firstName}
+              <br />
+              <span className="bg-gradient-to-r from-primary via-[#4f59f8] to-violet bg-clip-text text-transparent">
+                {lastName}
+              </span>
+              <span className="text-primary">.</span>
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: motionConfig.duration.slow,
+                delay: 0.14,
+                ease: motionConfig.easing,
+              }}
+              className="text-[16px] sm:text-[18px] lg:text-[19px] text-muted leading-[1.68] max-w-[520px] mb-9"
+            >
+              I transform complex logic into high-impact digital experiences through clean code,
+              modern architecture, and attention to detail.
             </motion.p>
 
             <motion.div
-              variants={itemVariants}
-              className="flex flex-col sm:flex-row gap-4 max-w-md"
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: motionConfig.duration.slow,
+                delay: 0.2,
+                ease: motionConfig.easing,
+              }}
+              className="flex flex-col sm:flex-row sm:items-center gap-3.5"
             >
               <button
-                className="cursor-pointer hover:scale-105 bg-blue-700 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-800 transition-all flex items-center justify-center gap-2 group shadow-xl shadow-blue-500/30 text-base min-w-42.5"
-                onClick={() => window.open('/CV_ANTHONY_BARRANTES.pdf', '_blank')}
+                type="button"
+                onClick={scrollToPortfolio}
+                className="cursor-pointer inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-primary hover:bg-primary-hover text-white text-[15px] font-medium shadow-[0_10px_24px_rgba(49,94,251,0.28)] hover:shadow-[0_14px_30px_rgba(49,94,251,0.36)] transition-all duration-200 hover:-translate-y-0.5 group"
               >
-                Download CV{' '}
-                <Download size={20} className="group-hover:translate-y-1 transition-transform" />
+                <span>Explore My Work</span>
+                <ArrowDownRight
+                  size={17}
+                  aria-hidden="true"
+                  className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
+                />
               </button>
-              <button 
-                onClick={() => {
-                  const elem = document.getElementById('contact');
-                  if (elem) elem.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="cursor-pointer bg-slate-300/70 border border-slate-200 px-8 py-4 rounded-full font-bold text-slate-950 hover:bg-slate-950 hover:text-white hover:scale-105 hover:border-slate-950 transition-all text-base shadow-sm hover:shadow-md"
-              >
-                Contact
-              </button>
-            </motion.div>
-          </motion.div>
 
-          <div className="relative h-64 sm:h-80 md:h-96 lg:h-137.5 flex items-center justify-center lg:justify-end mt-12 lg:mt-0">
-             <div className="w-full h-full flex items-center justify-center overflow-visible">
-                {mounted && (
-                  <DotLottiePlayer
-                    src="/hero-animation.lottie"
-                    autoplay
-                    loop
-                    className="w-full h-auto max-w-xl"
-                    style={{ 
-                        filter: 'drop-shadow(0 20px 50px rgba(59, 130, 246, 0.3))' 
-                    }}
-                  />
-                )}
-             </div>
+              <a
+                href={CONTACT_INFO.cvPath}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-surface border border-border-light hover:border-foreground/30 hover:text-primary text-foreground text-[15px] font-medium shadow-[0_2px_10px_rgba(21,23,29,0.04)] transition-all duration-200 hover:-translate-y-0.5 group"
+              >
+                <span>Download CV</span>
+                <Download
+                  size={16}
+                  aria-hidden="true"
+                  className="transition-transform duration-200 group-hover:translate-y-0.5"
+                />
+              </a>
+            </motion.div>
+
+            {/* Minimal Real Credibility Strip */}
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: motionConfig.duration.slow,
+                delay: 0.28,
+                ease: motionConfig.easing,
+              }}
+              className="mt-10 pt-6 border-t border-border-light flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted"
+            >
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true" />
+                <span>Computer Science · UCR</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-violet" aria-hidden="true" />
+                <span>Full-Stack &amp; Fintech</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-cyan" aria-hidden="true" />
+                <span>QA Automation</span>
+              </span>
+            </motion.div>
           </div>
+
+          {/* Right Column: Interactive Engineering Canvas */}
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              duration: motionConfig.duration.slow,
+              delay: 0.16,
+              ease: motionConfig.easing,
+            }}
+            className="w-full"
+          >
+            <HeroVisual />
+          </motion.div>
         </div>
       </div>
-
-      <style jsx>{`
-        .iridescent-shimmer {
-          background-size: 200% 200%;
-          animation: shimmer 12s infinite linear;
-        }
-        @keyframes shimmer {
-          0% { background-position: 0% 0%; }
-          50% { background-position: 100% 100%; }
-          100% { background-position: 0% 0%; }
-        }
-      `}</style>
     </section>
   );
 }

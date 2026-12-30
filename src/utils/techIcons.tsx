@@ -2,90 +2,94 @@
 
 import React from 'react';
 import {
-  Code2,
-  Database,
-  Layers,
-  Cloud,
-  GitBranch,
-  TestTube,
-  Smartphone,
-  Shield,
   Blocks,
-  Cpu,
-  Server,
-  FileCode2,
-  Terminal,
-  Globe,
-  Flame,
-  Workflow,
-  CheckCircle,
+  Boxes,
   Bug,
+  CheckCircle,
+  Cloud,
   Container,
+  Cpu,
+  Database,
+  FileCode2,
   FolderGit2,
+  GitBranch,
+  Globe,
   KeyRound,
+  Layers,
   Lock,
-  Boxes
+  Server,
+  Shield,
+  Smartphone,
+  Terminal,
+  TestTube,
+  Workflow,
+  Zap,
 } from 'lucide-react';
+import type { BadgeAccent } from '@/components/ui/TechnologyBadge';
 
-interface TechItem {
-  name: string;
-  icon: React.ReactNode;
-}
+const ICON_COLOR_CLASSES: Record<BadgeAccent, { light: string; dark: string }> = {
+  blue: { light: 'text-primary', dark: 'text-accent-blue-dark' },
+  violet: { light: 'text-violet', dark: 'text-accent-violet-dark' },
+  cyan: { light: 'text-cyan', dark: 'text-accent-cyan-dark' },
+  coral: { light: 'text-coral', dark: 'text-coral' },
+  lime: { light: 'text-foreground', dark: 'text-lime' },
+};
 
-export function getTechIcon(name: string): React.ReactNode {
+export function getTechIcon(
+  name: string,
+  dark = true,
+  accent: BadgeAccent = 'blue',
+): React.ReactNode {
   const normalized = name.toLowerCase().trim();
+  const colorClass = dark ? ICON_COLOR_CLASSES[accent].dark : ICON_COLOR_CLASSES[accent].light;
+  const iconClass = `w-3.5 h-3.5 ${colorClass} shrink-0`;
 
-  // Languages & Core
-  if (normalized === 'java') return <Cpu className="w-3.5 h-3.5 text-orange-400" />;
-  if (normalized === 'c++') return <FileCode2 className="w-3.5 h-3.5 text-blue-400" />;
-  if (normalized === 'oop') return <Blocks className="w-3.5 h-3.5 text-purple-400" />;
-  if (normalized === '.net') return <Server className="w-3.5 h-3.5 text-indigo-400" />;
+  if (normalized === 'java') return <Cpu className={iconClass} aria-hidden="true" />;
+  if (normalized === 'c++') return <FileCode2 className={iconClass} aria-hidden="true" />;
+  if (normalized === 'oop') return <Blocks className={iconClass} aria-hidden="true" />;
+  if (normalized === '.net') return <Server className={iconClass} aria-hidden="true" />;
 
-  // Frontend & Mobile
-  if (normalized === 'react native') return <Smartphone className="w-3.5 h-3.5 text-cyan-400" />;
-  if (normalized === 'react') return <Globe className="w-3.5 h-3.5 text-sky-400" />;
-  if (normalized === 'typescript') return <FileCode2 className="w-3.5 h-3.5 text-blue-400" />;
-  if (normalized === 'next.js') return <Globe className="w-3.5 h-3.5 text-white" />;
-  if (normalized === 'tailwind') return <Flame className="w-3.5 h-3.5 text-teal-400" />;
-  if (normalized === 'flutter') return <Smartphone className="w-3.5 h-3.5 text-sky-400" />;
-  if (normalized === 'mobile ui') return <Layers className="w-3.5 h-3.5 text-pink-400" />;
-  if (normalized === 'app publishing') return <Globe className="w-3.5 h-3.5 text-emerald-400" />;
+  if (normalized === 'react native') return <Smartphone className={iconClass} aria-hidden="true" />;
+  if (normalized === 'react') return <Globe className={iconClass} aria-hidden="true" />;
+  if (normalized === 'typescript') return <FileCode2 className={iconClass} aria-hidden="true" />;
+  if (normalized === 'next.js') return <Globe className={iconClass} aria-hidden="true" />;
+  if (normalized === 'tailwind' || normalized === 'tailwindcss')
+    return <Layers className={iconClass} aria-hidden="true" />;
+  if (normalized === 'flutter') return <Smartphone className={iconClass} aria-hidden="true" />;
+  if (normalized === 'mobile ui') return <Layers className={iconClass} aria-hidden="true" />;
+  if (normalized === 'app publishing') return <Globe className={iconClass} aria-hidden="true" />;
 
-  // Databases & Backend
-  if (normalized === 'sql') return <Database className="w-3.5 h-3.5 text-amber-400" />;
-  if (normalized === 'nosql') return <Database className="w-3.5 h-3.5 text-emerald-400" />;
-  if (normalized === 'mongodb') return <Database className="w-3.5 h-3.5 text-green-500" />;
-  if (normalized === 'postgresql') return <Database className="w-3.5 h-3.5 text-blue-400" />;
+  if (normalized === 'sql') return <Database className={iconClass} aria-hidden="true" />;
+  if (normalized === 'nosql') return <Database className={iconClass} aria-hidden="true" />;
+  if (normalized === 'mongodb') return <Database className={iconClass} aria-hidden="true" />;
+  if (normalized === 'postgresql') return <Database className={iconClass} aria-hidden="true" />;
+  if (normalized === 'redis') return <Database className={iconClass} aria-hidden="true" />;
 
-  // Cloud & DevOps
-  if (normalized === 'aws') return <Cloud className="w-3.5 h-3.5 text-amber-500" />;
-  if (normalized === 'docker') return <Container className="w-3.5 h-3.5 text-sky-400" />;
-  if (normalized === 'kubernetes') return <Boxes className="w-3.5 h-3.5 text-blue-500" />;
-  if (normalized === 'ci/cd') return <Workflow className="w-3.5 h-3.5 text-emerald-400" />;
+  if (normalized === 'aws') return <Cloud className={iconClass} aria-hidden="true" />;
+  if (normalized === 'docker') return <Container className={iconClass} aria-hidden="true" />;
+  if (normalized === 'kubernetes') return <Boxes className={iconClass} aria-hidden="true" />;
+  if (normalized === 'ci/cd') return <Workflow className={iconClass} aria-hidden="true" />;
 
-  // Version Control & Agile
-  if (normalized === 'git') return <FolderGit2 className="w-3.5 h-3.5 text-orange-500" />;
-  if (normalized === 'github') return <GitBranch className="w-3.5 h-3.5 text-purple-300" />;
-  if (normalized === 'agile') return <Workflow className="w-3.5 h-3.5 text-blue-400" />;
-  if (normalized === 'scrum') return <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />;
+  if (normalized === 'git') return <FolderGit2 className={iconClass} aria-hidden="true" />;
+  if (normalized === 'github') return <GitBranch className={iconClass} aria-hidden="true" />;
+  if (normalized === 'agile') return <Workflow className={iconClass} aria-hidden="true" />;
+  if (normalized === 'scrum') return <CheckCircle className={iconClass} aria-hidden="true" />;
 
-  // Testing & QA
-  if (normalized === 'jest') return <TestTube className="w-3.5 h-3.5 text-red-400" />;
-  if (normalized === 'cypress') return <Bug className="w-3.5 h-3.5 text-emerald-400" />;
-  if (normalized.includes('unit')) return <CheckCircle className="w-3.5 h-3.5 text-teal-400" />;
-  if (normalized.includes('e2e')) return <CheckCircle className="w-3.5 h-3.5 text-cyan-400" />;
+  if (normalized === 'jest') return <TestTube className={iconClass} aria-hidden="true" />;
+  if (normalized === 'cypress') return <Bug className={iconClass} aria-hidden="true" />;
+  if (normalized.includes('unit')) return <CheckCircle className={iconClass} aria-hidden="true" />;
+  if (normalized.includes('e2e')) return <CheckCircle className={iconClass} aria-hidden="true" />;
 
-  // API Architecture
-  if (normalized === 'rest') return <Server className="w-3.5 h-3.5 text-indigo-300" />;
-  if (normalized === 'graphql') return <Blocks className="w-3.5 h-3.5 text-pink-400" />;
-  if (normalized === 'websockets') return <Workflow className="w-3.5 h-3.5 text-yellow-400" />;
-  if (normalized === 'microservices') return <Boxes className="w-3.5 h-3.5 text-purple-400" />;
+  if (normalized === 'rest') return <Server className={iconClass} aria-hidden="true" />;
+  if (normalized === 'graphql') return <Blocks className={iconClass} aria-hidden="true" />;
+  if (normalized === 'websockets') return <Zap className={iconClass} aria-hidden="true" />;
+  if (normalized === 'microservices') return <Boxes className={iconClass} aria-hidden="true" />;
+  if (normalized === 'node.js') return <Server className={iconClass} aria-hidden="true" />;
 
-  // Security
-  if (normalized === 'oauth') return <KeyRound className="w-3.5 h-3.5 text-yellow-400" />;
-  if (normalized === 'jwt') return <KeyRound className="w-3.5 h-3.5 text-amber-400" />;
-  if (normalized === 'cryptography') return <Lock className="w-3.5 h-3.5 text-cyan-400" />;
-  if (normalized === 'owasp') return <Shield className="w-3.5 h-3.5 text-emerald-400" />;
+  if (normalized === 'oauth') return <KeyRound className={iconClass} aria-hidden="true" />;
+  if (normalized === 'jwt') return <KeyRound className={iconClass} aria-hidden="true" />;
+  if (normalized === 'cryptography') return <Lock className={iconClass} aria-hidden="true" />;
+  if (normalized === 'owasp') return <Shield className={iconClass} aria-hidden="true" />;
 
-  return <Terminal className="w-3.5 h-3.5 text-slate-400" />;
+  return <Terminal className={iconClass} aria-hidden="true" />;
 }

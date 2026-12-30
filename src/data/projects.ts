@@ -1,46 +1,56 @@
+export type ProjectAccent = 'blue' | 'violet' | 'cyan';
+
 export interface Project {
-  id: number;
+  id: string;
+  number: string;
   title: string;
   description: string;
-  tags: string[];
+  technologies: string[];
   image: string;
-  githubUrl: string;
-  liveUrl: string;
+  github?: string;
+  demo?: string;
   featured?: boolean;
+  accent?: ProjectAccent;
 }
 
 export const PROJECTS_DATA: Project[] = [
   {
-    id: 1,
+    id: '1',
+    number: '01',
     title: 'E-Commerce Enterprise SaaS Platform',
     description:
       'High-performance multi-tenant e-commerce platform with real-time analytics, automated inventory syncing, and customizable store fronts.',
-    tags: ['Next.js', 'TypeScript', 'TailwindCSS', 'PostgreSQL', 'Stripe'],
+    technologies: ['Next.js', 'TypeScript', 'TailwindCSS', 'PostgreSQL', 'Stripe'],
     image: '/project-1.png',
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
+    github: 'https://github.com',
+    demo: 'https://example.com',
     featured: true,
+    accent: 'blue',
   },
   {
-    id: 2,
+    id: '2',
+    number: '02',
     title: 'AI Workflow Automation Studio',
     description:
       'Intuitive drag-and-drop workflow canvas powered by LLMs for automated document processing and intelligent business automation.',
-    tags: ['React', 'Node.js', 'OpenAI API', 'Framer Motion', 'Zustand'],
+    technologies: ['React', 'Node.js', 'OpenAI API', 'Framer Motion', 'Zustand'],
     image: '/project-2.png',
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
-    featured: true,
+    github: 'https://github.com',
+    demo: 'https://example.com',
+    featured: false,
+    accent: 'violet',
   },
   {
-    id: 3,
+    id: '3',
+    number: '03',
     title: 'Real-Time Cloud Analytics Dashboard',
     description:
       'Comprehensive monitoring dashboard rendering live metrics, latency tracking, and server health alerts with sub-second responsiveness.',
-    tags: ['Next.js', 'Recharts', 'WebSockets', 'TailwindCSS', 'Redis'],
+    technologies: ['Next.js', 'Recharts', 'WebSockets', 'TailwindCSS', 'Redis'],
     image: '/project-3.png',
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
+    github: 'https://github.com',
+    demo: 'https://example.com',
     featured: false,
+    accent: 'cyan',
   },
 ];

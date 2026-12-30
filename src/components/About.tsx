@@ -1,142 +1,203 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Code2, Briefcase, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import Image from 'next/image';
+import SectionHeading from '@/components/ui/SectionHeading';
+import { CONTACT_INFO } from '@/data/navigation';
+import { motionConfig } from '@/lib/motionConfig';
+
+const SPECIALIZATION_MODULES = [
+  {
+    number: '01',
+    title: 'Computer Science',
+    description:
+      'Pursuing a Computer Science degree at the University of Costa Rica, building secure, scalable full-stack platforms and digital experiences.',
+    iconSrc: '/icons/icon_frontend.svg',
+    iconAlt: 'Frontend and software engineering glass icon',
+    spanClass: 'sm:col-span-2',
+    surfaceClass: 'bg-[#EEF2FF] border-primary/20 hover:border-primary/45',
+    watermarkClass: 'text-primary/10',
+    tag: 'Engineering Core',
+    tagClass: 'bg-surface/85 text-primary border-primary/15',
+  },
+  {
+    number: '02',
+    title: 'Finance & Accounting',
+    description:
+      'Technical foundation in accounting that connects business operations, financial workflows, and executive goals with software architecture.',
+    iconSrc: '/icons/icon_fintech_data.svg',
+    iconAlt: 'Fintech and data analytics glass icon',
+    spanClass: 'sm:col-span-1',
+    surfaceClass: 'bg-[#F4F0FF] border-violet/20 hover:border-violet/45',
+    watermarkClass: 'text-violet/10',
+    tag: 'Domain Lens',
+    tagClass: 'bg-surface/85 text-violet border-violet/15',
+  },
+  {
+    number: '03',
+    title: 'QA & Automation',
+    description:
+      'Rigorous QA standards and workflow automation designed to reduce manual overhead and guarantee production reliability.',
+    iconSrc: '/icons/icon_qa_automation.svg',
+    iconAlt: 'QA and automation shield glass icon',
+    spanClass: 'sm:col-span-1',
+    surfaceClass: 'bg-[#ECF9FC] border-cyan/25 hover:border-cyan/50',
+    watermarkClass: 'text-cyan/12',
+    tag: 'Reliability',
+    tagClass: 'bg-surface/85 text-[#068DA3] border-cyan/20',
+  },
+] as const;
+
+const PROFILE_META = [
+  { label: 'Location', value: 'Costa Rica', dotClass: 'bg-lime' },
+  { label: 'Education', value: 'University of Costa Rica', dotClass: 'bg-primary' },
+  { label: 'Focus', value: 'Full-Stack & Fintech', dotClass: 'bg-violet' },
+  { label: 'Practice', value: 'Systems & QA Automation', dotClass: 'bg-cyan' },
+] as const;
 
 export default function About() {
   return (
     <section
       id="about"
-      className="min-h-screen py-24 lg:py-0 w-full flex items-center justify-center px-6 md:px-24 bg-transparent relative"
+      className="relative w-full bg-surface text-foreground border-t border-border-light py-24 md:py-32 lg:py-36 overflow-hidden"
     >
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <div
-          className="absolute inset-0 opacity-[0.03]"
-          style={{
-            backgroundImage:
-              'radial-gradient(circle at 1px 1px, var(--foreground) 1.5px, transparent 0)',
-            backgroundSize: '40px 40px',
-          }}
-        />
+      {/* Subtle architectural dot texture */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 pointer-events-none opacity-[0.035]"
+        style={{
+          backgroundImage: 'radial-gradient(circle at 1px 1px, #15171d 1px, transparent 0)',
+          backgroundSize: '36px 36px',
+        }}
+      />
 
-        <div className="hidden md:block">
-          <div
-            className="absolute top-[15%] left-[15%] w-16 h-16 border border-primary/10 rounded-xl animate-float-box"
-            style={{
-              '--float-x': '20px',
-              '--float-y': '40px',
-              '--float-rot': '45deg',
-              '--float-duration': '12s',
-            } as React.CSSProperties}
-          />
-          <div
-            className="absolute bottom-[25%] right-[20%] w-24 h-24 border border-purple-400/10 rounded-full animate-float-box"
-            style={{
-              '--float-x': '-10px',
-              '--float-y': '-30px',
-              '--float-rot': '-20deg',
-              '--float-duration': '10s',
-              '--float-delay': '1s',
-            } as React.CSSProperties}
-          />
+      <div className="section-container relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+          {/* Left Column (5 cols): Editorial Bio & Structured Metadata */}
+          <div className="lg:col-span-5">
+            <SectionHeading
+              number="02"
+              eyebrow="About Me"
+              title="More than just code."
+              description="I am a proactive learner and collaborative leader focused on delivering high-performance fintech solutions, ensuring robust system stability while optimizing user experiences through data-driven analysis."
+              accent="violet"
+            />
 
-          <div
-            className="absolute -top-[10%] -left-[10%] w-[75%] h-[75%] bg-blue-600/30 rounded-full blur-[140px] animate-pulse-blur"
-            style={{
-              mixBlendMode: 'multiply',
-              '--base-opacity': '0.4',
-              '--pulse-duration': '10s',
-            } as React.CSSProperties}
-          />
-          <div
-            className="absolute top-[20%] right-[0%] w-[65%] h-[65%] bg-purple-500/25 rounded-full blur-[130px] animate-pulse-blur"
-            style={{
-              mixBlendMode: 'multiply',
-              '--base-opacity': '0.35',
-              '--pulse-duration': '12s',
-              '--pulse-delay': '1s',
-            } as React.CSSProperties}
-          />
+            <motion.div
+              initial={motionConfig.reveal.initial}
+              whileInView={motionConfig.reveal.whileInView}
+              viewport={motionConfig.viewport}
+              transition={{
+                duration: motionConfig.duration.normal,
+                delay: 0.1,
+                ease: motionConfig.easing,
+              }}
+              className="mt-7"
+            >
+              <a
+                href={CONTACT_INFO.cvPath}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[15px] font-medium text-primary hover:text-primary-hover transition-colors duration-200 group"
+              >
+                <span>View full curriculum vitae</span>
+                <ArrowUpRight
+                  size={16}
+                  aria-hidden="true"
+                  className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            </motion.div>
+
+            <motion.dl
+              initial={motionConfig.reveal.initial}
+              whileInView={motionConfig.reveal.whileInView}
+              viewport={motionConfig.viewport}
+              transition={{
+                duration: motionConfig.duration.normal,
+                delay: 0.16,
+                ease: motionConfig.easing,
+              }}
+              className="mt-10 pt-8 border-t border-border-light grid grid-cols-2 gap-x-5 gap-y-5"
+            >
+              {PROFILE_META.map((item) => (
+                <div
+                  key={item.label}
+                  className="rounded-[16px] bg-background/80 border border-border-light/90 px-4 py-3.5"
+                >
+                  <dt className="flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.15em] text-muted mb-1">
+                    <span className={`w-1.5 h-1.5 rounded-full ${item.dotClass}`} aria-hidden="true" />
+                    <span>{item.label}</span>
+                  </dt>
+                  <dd className="text-[14px] sm:text-[15px] font-medium text-foreground leading-snug">
+                    {item.value}
+                  </dd>
+                </div>
+              ))}
+            </motion.dl>
+          </div>
+
+          {/* Right Column (7 cols): Asymmetric Color-Differentiated Modules with Custom ArtCraft Icons */}
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            {SPECIALIZATION_MODULES.map((mod, idx) => {
+              const isLead = idx === 0;
+
+              return (
+                <motion.article
+                  key={mod.number}
+                  initial={{ opacity: 0, y: 14 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={motionConfig.viewport}
+                  transition={{
+                    duration: motionConfig.duration.normal,
+                    delay: idx * 0.08,
+                    ease: motionConfig.easing,
+                  }}
+                  className={`relative overflow-hidden rounded-[22px] border p-6 sm:p-7 transition-all duration-300 hover:-translate-y-0.5 shadow-[0_8px_24px_rgba(21,23,29,0.035)] ${mod.spanClass} ${mod.surfaceClass}`}
+                >
+                  {/* Editorial oversized numeral accent */}
+                  <span
+                    aria-hidden="true"
+                    className={`pointer-events-none select-none absolute -top-2 right-5 font-mono text-[68px] sm:text-[78px] font-bold leading-none tracking-[-0.06em] ${mod.watermarkClass}`}
+                  >
+                    {mod.number}
+                  </span>
+
+                  <div className="relative z-10 flex flex-col h-full justify-between">
+                    <div className="flex items-center justify-between gap-3 mb-5">
+                      <div className="w-14 h-14 flex items-center justify-center shrink-0">
+                        <Image
+                          src={mod.iconSrc}
+                          alt={mod.iconAlt}
+                          width={56}
+                          height={56}
+                          className="w-14 h-14 object-contain drop-shadow-[0_6px_12px_rgba(17,24,39,0.14)]"
+                        />
+                      </div>
+
+                      <span
+                        className={`font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] px-3 py-1 rounded-full border ${mod.tagClass}`}
+                      >
+                        {mod.number} · {mod.tag}
+                      </span>
+                    </div>
+
+                    <div className={isLead ? 'max-w-xl' : ''}>
+                      <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-[-0.03em] text-foreground mb-2.5">
+                        {mod.title}
+                      </h3>
+                      <p className="text-[15px] text-[#4C525E] leading-[1.65]">
+                        {mod.description}
+                      </p>
+                    </div>
+                  </div>
+                </motion.article>
+              );
+            })}
+          </div>
         </div>
       </div>
-
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.1 }}
-        variants={{
-          hidden: { opacity: 0 },
-          visible: { opacity: 1, transition: { staggerChildren: 0.2, delayChildren: 0.1 } },
-        }}
-        className="max-w-6xl mx-auto relative z-10 w-full"
-      >
-        <motion.span
-          variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
-          className="text-primary font-mono text-xs font-bold tracking-[0.4em] uppercase mb-6 block text-center md:text-left"
-        >
-          About Me
-        </motion.span>
-        
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* Main Title Column */}
-          <motion.div 
-            variants={{ hidden: { opacity: 0, x: -30 }, visible: { opacity: 1, x: 0 } }}
-            className="lg:col-span-5 h-full flex flex-col justify-center"
-          >
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-center md:text-left leading-tight">
-              Bridging <br/><span className="text-primary">Technology</span><br/>& <span className="text-primary">Business</span>.
-            </h2>
-            <p className="text-lg text-foreground/60 leading-relaxed font-medium text-center md:text-left">
-              I am a proactive learner and a collaborative leader focused on delivering high-performance fintech solutions. 
-              My goal is to ensure robust system stability while optimizing user experiences through data-driven analysis.
-            </p>
-          </motion.div>
-
-          {/* Bento Cards Column */}
-          <motion.div 
-            className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-4"
-          >
-            <motion.div
-              variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
-              className="md:col-span-2 bg-white/40 backdrop-blur-xl border border-gray-200/50 rounded-3xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group"
-            >
-              <div className="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <Code2 size={24} strokeWidth={2} />
-              </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground/90">Computer Science</h3>
-              <p className="text-foreground/70 leading-relaxed">
-                Currently pursuing a degree at the University of Costa Rica. With hands-on experience in full-stack development, I specialize in building secure, highly scalable platforms and digital experiences.
-              </p>
-            </motion.div>
-
-            <motion.div
-              variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
-              className="bg-white/40 backdrop-blur-xl border border-gray-200/50 rounded-3xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group"
-            >
-              <div className="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                 <Briefcase size={24} strokeWidth={2} />
-              </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground/90">Finance & Accounting</h3>
-              <p className="text-foreground/70 leading-relaxed text-sm">
-                A solid technical foundation in accounting allows me to excel at understanding business operations and bridging the gap between technical requirements and executive stakeholders.
-              </p>
-            </motion.div>
-
-            <motion.div
-              variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
-              className="bg-white/40 backdrop-blur-xl border border-gray-200/50 rounded-3xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group"
-            >
-              <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <ShieldCheck size={24} strokeWidth={2} />
-              </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground/90">QA & Automation</h3>
-              <p className="text-foreground/70 leading-relaxed text-sm">
-                Expertise in orchestrating rigorous standard QA protocols and automating complex administrative workflows to reduce manual operation load and guarantee system integrity.
-              </p>
-            </motion.div>
-          </motion.div>
-        </div>
-      </motion.div>
     </section>
   );
 }

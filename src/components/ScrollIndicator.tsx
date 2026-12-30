@@ -1,107 +1,56 @@
 'use client';
 
-import { motion } from 'framer-motion';
-import { useEffect, useMemo, useState } from 'react';
+import { NAV_LINKS } from '@/data/navigation';
+import { useActiveSection } from '@/hooks/useActiveSection';
 
 export default function ScrollIndicator() {
-  const [activeSection, setActiveSection] = useState('hero');
-
-  const sections = useMemo(
-    () => [
-      { id: 'hero', label: 'Home' },
-      { id: 'about', label: 'About' },
-      { id: 'skills', label: 'Skills' },
-      { id: 'portfolio', label: 'Portfolio' },
-      { id: 'contact', label: 'Contact' },
-    ],
-    [],
-  );
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
-        });
-      },
-      { threshold: 0.6 },
-    );
-
-    sections.forEach((sec) => {
-      const element = document.getElementById(sec.id);
-      if (element) observer.observe(element);
-    });
-
-    return () => observer.disconnect();
-  }, [sections]);
-
-  const isDarkBg = activeSection === 'skills' || activeSection === 'contact';
+  const { activeSection, isDarkBg } = useActiveSection();
 
   return (
-    <div className="fixed right-8 top-1/2 -translate-y-1/2 z-100 hidden md:flex flex-col gap-6">
-      {sections.map((sec) => {
+    <aside
+      aria-label="Section progress indicator"
+      className="fixed right-6 top-1/2 -translate-y-1/2 z-40 hidden lg:flex flex-col items-end gap-3"
+    >
+      {NAV_LINKS.map((sec) => {
         const isActive = activeSection === sec.id;
 
         return (
           <a
             key={sec.id}
-            href={`#${sec.id}`}
+            href={sec.href}
+            aria-label={`Jump to ${sec.name}`}
+            aria-current={isActive ? 'location' : undefined}
             onClick={(e) => {
               e.preventDefault();
               const elem = document.getElementById(sec.id);
               if (elem) elem.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="relative flex items-center justify-center w-4 h-4 group"
-            aria-label={sec.label}
+            className="group relative flex items-center justify-end py-1 pl-4"
           >
-            {/* Label Tooltip */}
             <span
-              className={`absolute right-6 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none whitespace-nowrap translate-x-2 group-hover:translate-x-0
-                ${
-                  isDarkBg
-                    ? 'bg-white/90 text-black shadow-[0_4px_12px_rgba(255,255,255,0.1)]'
-                    : 'bg-black/80 text-white shadow-[0_4px_12px_rgba(0,0,0,0.1)]'
-                }
-              `}
+              className={`mr-3 px-2.5 py-0.5 rounded-md font-mono text-[10px] font-medium uppercase tracking-[0.14em] opacity-0 translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-200 pointer-events-none whitespace-nowrap border shadow-sm ${
+                isDarkBg
+                  ? 'bg-dark-surface border-dark-border text-white'
+                  : 'bg-surface border-border-light text-foreground'
+              }`}
             >
-              {sec.label}
+              {sec.name}
             </span>
 
-            {/* --- ONDA ANIMADA CORREGIDA --- */}
-            {isActive && (
-              <motion.span
-                // Cambiamos initial opacity a 0 y usamos animate con keyframes
-                initial={{ scale: 1, opacity: 0 }}
-                animate={{ 
-                  scale: [1, 2.5], 
-                  opacity: [0, 0.5, 0] // Inicia en 0, sube a 0.5 y vuelve a 0
-                }}
-                transition={{
-                  duration: 2,
-                  repeat: Infinity,
-                  ease: 'linear', // Linear suele sentirse más natural para ondas constantes
-                }}
-                className="absolute inset-0 rounded-full bg-linear-to-tr from-blue-600 to-purple-500 pointer-events-none"
-              />
-            )}
-
-            {/* Punto Central */}
-            <div
-              className={`w-2.5 h-2.5 rounded-full z-10 transition-all duration-500
-                ${
-                  isActive
-                    ? 'bg-linear-to-tr from-blue-600 to-purple-600 scale-110 shadow-[0_0_15px_rgba(37,99,235,0.4)]'
-                    : isDarkBg
-                    ? 'bg-white/30 group-hover:bg-white/70'
-                    : 'bg-black/20 group-hover:bg-black/50'
-                }
-              `}
+            <span
+              className={`block rounded-full transition-all duration-200 ${
+                isActive
+                  ? isDarkBg
+                    ? 'w-[3px] h-7 bg-gradient-to-b from-accent-blue-dark to-accent-cyan-dark'
+                    : 'w-[3px] h-7 bg-primary'
+                  : isDarkBg
+                    ? 'w-[2px] h-4 bg-dark-border group-hover:bg-dark-muted'
+                    : 'w-[2px] h-4 bg-[#D2CFC8] group-hover:bg-muted'
+              }`}
             />
           </a>
         );
       })}
-    </div>
+    </aside>
   );
 }

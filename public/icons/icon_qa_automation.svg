@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="qa_linear_gradient_1" x1="22" y1="16" x2="106" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182133"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="qa_linear_gradient_2" x1="31" y1="26" x2="97" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38d4ec" stop-opacity="0.25"/>
+      <stop offset="0.55" stop-color="#08b9d6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#08b9d6" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="qa_linear_gradient_3" x1="22" y1="16" x2="106" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="qa_linear_gradient_4" x1="31" y1="26" x2="97" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#38d4ec" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="qa_linear_gradient_5" x1="42" y1="42" x2="86" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38d4ec"/>
+      <stop offset="0.75" stop-color="#08b9d6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#08b9d6" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <title>icon_qa_automation.svg</title>
+  <g id="layer_base">
+    <path d="M58.75 19.24 C62.25 17.08 65.75 17.08 69.25 19.24 L101.25 38.99 C104.42 40.94 106 43.78 106 47.5 L106 75.34 C106 78.66 104.67 81.32 102.02 83.32 L70.02 107.46 C66.01 110.49 61.99 110.49 57.98 107.46 L25.98 83.32 C23.33 81.32 22 78.66 22 75.34 L22 47.5 C22 43.78 23.58 40.94 26.75 38.99 Z" fill="url(#qa_linear_gradient_1)" stroke="#273247" stroke-width="1.25"/>
+  </g>
+  <g id="layer_glass">
+    <path d="M59.78 28.63 C62.59 26.88 65.41 26.88 68.22 28.63 L93.22 44.17 C95.74 45.74 97 48 97 50.97 L97 72.95 C97 75.6 95.95 77.72 93.84 79.32 L68.84 98.32 C65.61 100.77 62.39 100.77 59.16 98.32 L34.16 79.32 C32.05 77.72 31 75.6 31 72.95 L31 50.97 C31 48 32.26 45.74 34.78 44.17 Z" fill="url(#qa_linear_gradient_2)"/>
+  </g>
+  <g id="layer_specular">
+    <path d="M58.75 19.24 C62.25 17.08 65.75 17.08 69.25 19.24 L101.25 38.99 C104.42 40.94 106 43.78 106 47.5 L106 75.34 C106 78.66 104.67 81.32 102.02 83.32 L70.02 107.46 C66.01 110.49 61.99 110.49 57.98 107.46 L25.98 83.32 C23.33 81.32 22 78.66 22 75.34 L22 47.5 C22 43.78 23.58 40.94 26.75 38.99 Z" fill="none" stroke="url(#qa_linear_gradient_3)" stroke-width="1.5"/>
+    <path d="M59.78 28.63 C62.59 26.88 65.41 26.88 68.22 28.63 L93.22 44.17 C95.74 45.74 97 48 97 50.97 L97 72.95 C97 75.6 95.95 77.72 93.84 79.32 L68.84 98.32 C65.61 100.77 62.39 100.77 59.16 98.32 L34.16 79.32 C32.05 77.72 31 75.6 31 72.95 L31 50.97 C31 48 32.26 45.74 34.78 44.17 Z" fill="none" stroke="url(#qa_linear_gradient_4)" stroke-width="1.25"/>
+  </g>
+  <g id="layer_accent">
+    <circle cx="64" cy="64" r="21" fill="none" stroke="#38d4ec" stroke-opacity="0.16"/>
+    <path d="M64 43 C75.14 43 84.35 51.7 84.97 62.82 C85.6 73.95 77.42 83.63 66.35 84.87 C55.27 86.11 45.16 78.49 43.3 67.5" fill="none" stroke="url(#qa_linear_gradient_5)" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="64" cy="43" r="2.1" fill="#38d4ec"/>
+    <polyline points="54.5,64.5 61,71 74.5,57.5" fill="none" stroke="#b9d96c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
