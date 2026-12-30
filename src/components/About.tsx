@@ -60,7 +60,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="relative w-full bg-surface text-foreground border-t border-border-light py-24 md:py-32 lg:py-36 overflow-hidden"
+      className="relative w-full editorial-canvas text-foreground border-t border-border-light py-24 md:py-32 lg:py-36 overflow-hidden"
     >
       {/* Subtle architectural dot texture */}
       <div
@@ -124,7 +124,7 @@ export default function About() {
               {PROFILE_META.map((item) => (
                 <div
                   key={item.label}
-                  className="rounded-[16px] bg-background/80 border border-border-light/90 px-4 py-3.5"
+                  className="rounded-[16px] bg-surface/90 border border-border-light px-4 py-3.5 shadow-[0_2px_10px_rgba(21,23,29,0.03)]"
                 >
                   <dt className="flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.15em] text-muted mb-1">
                     <span className={`w-1.5 h-1.5 rounded-full ${item.dotClass}`} aria-hidden="true" />

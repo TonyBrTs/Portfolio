@@ -23,7 +23,7 @@ export default function Hero({ nombre }: HeroProps) {
   return (
     <section
       id="hero"
-      className="relative w-full bg-background text-foreground pt-28 pb-20 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 overflow-hidden"
+      className="relative w-full editorial-canvas text-foreground pt-28 pb-20 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 overflow-hidden"
     >
       {/* Controlled ambient color halos on Warm Canvas */}
       <div

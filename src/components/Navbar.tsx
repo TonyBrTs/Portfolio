@@ -41,8 +41,8 @@ export default function Navbar() {
             ? 'bg-dark-surface/94 border-dark-border text-white shadow-[0_8px_28px_rgba(0,0,0,0.34)]'
             : 'bg-dark-surface/84 border-dark-border/80 text-white shadow-[0_2px_12px_rgba(0,0,0,0.20)]'
           : isScrolled
-            ? 'bg-surface/94 border-border-light text-foreground shadow-[0_8px_28px_rgba(21,23,29,0.08)]'
-            : 'bg-surface/84 border-border-light/90 text-foreground shadow-[0_2px_14px_rgba(21,23,29,0.04)]'
+            ? 'bg-[#EAEBF3]/94 border-[#D4D8E5] text-foreground shadow-[0_8px_28px_rgba(21,23,29,0.09)]'
+            : 'bg-[#EAEBF3]/86 border-[#D4D8E5]/90 text-foreground shadow-[0_2px_14px_rgba(21,23,29,0.05)]'
       }`}
     >
       {/* Signature 2px Vibrant accent hairline along top edge */}
@@ -110,7 +110,7 @@ export default function Navbar() {
                 ? 'bg-primary border-primary text-white'
                 : isHeaderDark
                   ? 'bg-dark border-dark-border text-white'
-                  : 'bg-background border-border-light text-foreground'
+                  : 'bg-surface/90 border-[#D4D8E5] text-foreground'
             }`}
           >
             {isOpen ? <X size={19} aria-hidden="true" /> : <Menu size={19} aria-hidden="true" />}
@@ -129,7 +129,7 @@ export default function Navbar() {
               className={`border-t ${
                 isHeaderDark
                   ? 'bg-dark border-dark-border text-white'
-                  : 'bg-surface border-border-light text-foreground'
+                  : 'bg-[#EAEBF3] border-[#D4D8E5] text-foreground'
               }`}
             >
               <div className="section-container py-3 flex flex-col gap-1">

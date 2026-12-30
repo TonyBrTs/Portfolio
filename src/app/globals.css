@@ -2,12 +2,13 @@
 
 :root {
   /* Light surfaces & text */
-  --background: #f4f2ed;
+  --background: #e9ecf5;
+  --background-cool: #e6eaf3;
   --foreground: #15171d;
   --surface: #ffffff;
-  --surface-muted: #eceae4;
-  --muted: #666b75;
-  --border: #e3e1dc;
+  --surface-muted: #dfdCD3;
+  --muted: #525763;
+  --border: #d5d3cc;
 
   /* Dark surfaces & text */
   --dark: #111827;
@@ -45,6 +46,7 @@
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-cool: var(--background-cool);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
   --color-surface-muted: var(--surface-muted);
@@ -113,6 +115,10 @@ body {
 :focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 3px;
+}
+
+.editorial-canvas {
+  background: linear-gradient(135deg, #ece9e1 0%, #e7ebf6 54%, #ebe7f6 100%);
 }
 
 .section-container {

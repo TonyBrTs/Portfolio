@@ -8,7 +8,7 @@ export default function Portfolio() {
   return (
     <section
       id="portfolio"
-      className="w-full bg-background text-foreground py-24 md:py-32 lg:py-36"
+      className="w-full editorial-canvas text-foreground py-24 md:py-32 lg:py-36"
     >
       <div className="section-container">
         <SectionHeading
