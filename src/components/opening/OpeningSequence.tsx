@@ -83,48 +83,23 @@ export default function OpeningSequence() {
             }}
           />
 
-          {/* Precision metallic ring emblem */}
+          {/* ArtCraft EffectCraft 60fps machined vector emblem */}
           <motion.div
             aria-hidden="true"
-            initial={{ scale: 0.78, opacity: 0, rotate: -24 }}
-            animate={{ scale: 1, opacity: 1, rotate: 0 }}
-            transition={{ duration: 0.9, ease: motionConfig.easingCinematic }}
-            className="relative mb-10 flex h-28 w-28 items-center justify-center"
+            initial={{ scale: 0.78, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ duration: 0.85, ease: motionConfig.easingCinematic }}
+            className="relative mb-9 flex h-44 w-44 items-center justify-center"
           >
-            <svg viewBox="0 0 120 120" className="h-full w-full">
-              <defs>
-                <linearGradient id="introRingChrome" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#E9ECF5" stopOpacity="0.85" />
-                  <stop offset="45%" stopColor="#477BFF" stopOpacity="0.95" />
-                  <stop offset="80%" stopColor="#9565FF" stopOpacity="0.85" />
-                  <stop offset="100%" stopColor="#55E6FF" stopOpacity="0.9" />
-                </linearGradient>
-              </defs>
-              <circle
-                cx="60"
-                cy="60"
-                r="52"
-                fill="none"
-                stroke="url(#introRingChrome)"
-                strokeWidth="1.5"
-                strokeDasharray="190 36"
-              />
-              <circle
-                cx="60"
-                cy="60"
-                r="40"
-                fill="none"
-                stroke="rgba(233,236,245,0.22)"
-                strokeWidth="1"
-              />
-              <polygon
-                points="60,34 80,60 60,86 40,60"
-                fill="rgba(71,123,255,0.12)"
-                stroke="#55E6FF"
-                strokeOpacity="0.7"
-                strokeWidth="1.2"
-              />
-            </svg>
+            <video
+              src="/assets/videos/tech-ecosystem.webm"
+              poster="/assets/images/tech-ecosystem-poster.png"
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="h-full w-full object-contain select-none"
+            />
           </motion.div>
 
           {/* Identity Reveal */}

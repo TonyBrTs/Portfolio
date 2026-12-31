@@ -1,0 +1,29 @@
+[
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\hero-stage-01-compass.clean.svg",
+      "cx": 400,
+      "cy": 400,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\hero-stage-02-brackets.clean.svg",
+      "cx": 400,
+      "cy": 400,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\hero-stage-03-beacons.clean.svg",
+      "cx": 400,
+      "cy": 400,
+      "layer": "new"
+    }
+  }
+]

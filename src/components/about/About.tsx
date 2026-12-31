@@ -29,6 +29,21 @@ type TimelineFilter = 'All' | TimelineEntry['category'];
 
 const TIMELINE_FILTERS: TimelineFilter[] = ['All', 'Experience', 'Education', 'Training'];
 
+const PILLAR_EMBLEMS: Record<string, { src: string; alt: string }> = {
+  'computer-science': {
+    src: '/assets/icons/emblem-cs.svg',
+    alt: 'VectorCraft geometric emblem for Computer Science systems architecture',
+  },
+  fintech: {
+    src: '/assets/icons/emblem-fintech.svg',
+    alt: 'VectorCraft geometric emblem for Fintech and financial engineering',
+  },
+  'qa-automation': {
+    src: '/assets/icons/emblem-qa.svg',
+    alt: 'VectorCraft geometric emblem for QA Automation and software verification',
+  },
+};
+
 const PILLAR_ACCENT_STYLES: Record<
   IdentityPillar['accent'],
   {
@@ -357,17 +372,28 @@ export default function About() {
                   />
 
                   <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 items-start">
-                    {/* Oversized Index Numeral */}
-                    <div className="md:col-span-2 flex items-center md:flex-col md:items-start gap-3">
-                      <span
-                        className={`font-display text-4xl sm:text-5xl lg:text-[3.5rem] leading-none font-bold tracking-[-0.04em] ${accent.numeral}`}
-                      >
-                        {pillar.index}
-                      </span>
-                      <span
-                        aria-hidden="true"
-                        className={`h-px w-10 md:w-12 ${accent.rule}`}
-                      />
+                    {/* Oversized Index Numeral + VectorCraft Emblem */}
+                    <div className="md:col-span-2 flex items-center md:flex-col md:items-start gap-3.5">
+                      {PILLAR_EMBLEMS[pillar.id] && (
+                        <Image
+                          src={PILLAR_EMBLEMS[pillar.id].src}
+                          alt={PILLAR_EMBLEMS[pillar.id].alt}
+                          width={64}
+                          height={64}
+                          className="w-16 h-16 shrink-0 drop-shadow-[0_12px_24px_rgba(7,9,18,0.75)] transition-transform duration-300 group-hover:scale-105"
+                        />
+                      )}
+                      <div className="flex items-center md:flex-col md:items-start gap-2.5">
+                        <span
+                          className={`font-display text-3xl sm:text-4xl lg:text-[2.75rem] leading-none font-bold tracking-[-0.04em] ${accent.numeral}`}
+                        >
+                          {pillar.index}
+                        </span>
+                        <span
+                          aria-hidden="true"
+                          className={`h-px w-8 md:w-10 ${accent.rule}`}
+                        />
+                      </div>
                     </div>
 
                     {/* Title & Subtitle */}

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="vc_emblem_qa_linear-gradient-1" x1="10" y1="10" x2="246" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#273659"/>
+      <stop offset="0.32" stop-color="#141e36"/>
+      <stop offset="0.7" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#1d2a4a"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-2" x1="10" y1="10" x2="246" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2f5fc" stop-opacity="0.92"/>
+      <stop offset="0.22" stop-color="#98a6c7" stop-opacity="0.65"/>
+      <stop offset="0.52" stop-color="#55e6ff" stop-opacity="0.95"/>
+      <stop offset="0.82" stop-color="#477bff" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#e9ecf5" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-3" x1="58" y1="38" x2="198" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e2538"/>
+      <stop offset="0.55" stop-color="#080d1a"/>
+      <stop offset="1" stop-color="#0e162b"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-4" x1="175.03" y1="57.55" x2="245.52" y2="80.49" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-5" x1="41.99" y1="78.67" x2="112.48" y2="101.61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-6" x1="70" y1="58" x2="70" y2="197.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5" stop-opacity="0.95"/>
+      <stop offset="0.48" stop-color="#8a99bc" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#3c4b6e" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-7" x1="84" y1="73" x2="188.59" y2="159.42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+    <linearGradient id="vc_emblem_qa_linear-gradient-8" x1="60.91" y1="28" x2="185.44" y2="130.07" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.38" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <title>emblem-qa.raw.svg</title>
+  <g id="vc_emblem_qa_Layer_1" data-name="Layer 1">
+    <path d="M64 10 L192 10 C221.82 10 246 34.18 246 64 L246 192 C246 221.82 221.82 246 192 246 L64 246 C34.18 246 10 221.82 10 192 L10 64 C10 34.18 34.18 10 64 10 Z" fill="url(#vc_emblem_qa_linear-gradient-1)"/>
+    <path d="M64 10 L192 10 C221.82 10 246 34.18 246 64 L246 192 C246 221.82 221.82 246 192 246 L64 246 C34.18 246 10 221.82 10 192 L10 64 C10 34.18 34.18 10 64 10 Z M64 15.5 C37.21 15.5 15.5 37.21 15.5 64 L15.5 192 C15.5 218.79 37.21 240.5 64 240.5 L192 240.5 C218.79 240.5 240.5 218.79 240.5 192 L240.5 64 C240.5 37.21 218.79 15.5 192 15.5 Z" fill="url(#vc_emblem_qa_linear-gradient-2)" fill-rule="evenodd"/>
+    <path d="M66 24 L190 24 C213.2 24 232 42.8 232 66 L232 190 C232 213.2 213.2 232 190 232 L66 232 C42.8 232 24 213.2 24 190 L24 66 C24 42.8 42.8 24 66 24 Z" fill="#070b16"/>
+    <path d="M66 28 L190 28 C210.99 28 228 45.01 228 66 L228 190 C228 210.99 210.99 228 190 228 L66 228 C45.01 228 28 210.99 28 190 L28 66 C28 45.01 45.01 28 66 28 Z" fill="url(#vc_emblem_qa_linear-gradient-3)"/>
+    <path d="M66 28 L190 28 C210.99 28 228 45.01 228 66 L228 190 C228 210.99 210.99 228 190 228 L66 228 C45.01 228 28 210.99 28 190 L28 66 C28 45.01 45.01 28 66 28 Z M66 30 C46.12 30 30 46.12 30 66 L30 190 C30 209.88 46.12 226 66 226 L190 226 C209.88 226 226 209.88 226 190 L226 66 C226 46.12 209.88 30 190 30 Z" fill="#e9ecf5" fill-rule="evenodd" opacity="0.14"/>
+    <circle cx="44" cy="44" r="4.5" fill="#1e2b4a"/>
+    <circle cx="44" cy="44" r="2" fill="#8992a8"/>
+    <circle cx="212" cy="44" r="4.5" fill="#1e2b4a"/>
+    <circle cx="212" cy="44" r="2" fill="#8992a8"/>
+    <circle cx="44" cy="212" r="4.5" fill="#1e2b4a"/>
+    <circle cx="44" cy="212" r="2" fill="#8992a8"/>
+    <circle cx="212" cy="212" r="4.5" fill="#1e2b4a"/>
+    <circle cx="212" cy="212" r="2" fill="#8992a8"/>
+    <path d="M128 36 C77.19 36 36 77.19 36 128 C36 178.81 77.19 220 128 220 C178.81 220 220 178.81 220 128 C220 77.19 178.81 36 128 36 Z M128 38 C177.71 38 218 78.29 218 128 C218 177.71 177.71 218 128 218 C78.29 218 38 177.71 38 128 C38 78.29 78.29 38 128 38 Z" fill="#e9ecf5" fill-rule="evenodd" opacity="0.08"/>
+    <rect x="222" y="126.92" width="9" height="2.17" fill="#55e6ff" opacity="0.72"/>
+    <polygon points="220.69,143.63 225.62,144.5 225.37,145.88 220.45,145.01" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="216.57,159.49 221.27,161.2 220.79,162.52 216.09,160.81" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="209.76,174.39 214.09,176.89 213.39,178.11 209.06,175.61" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="200.46,187.89 204.29,191.1 203.39,192.17 199.56,188.96" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="188.96,199.56 192.17,203.39 191.1,204.29 187.89,200.46" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="175.61,209.06 178.11,213.39 176.89,214.09 174.39,209.76" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="160.81,216.09 162.52,220.79 161.2,221.27 159.49,216.57" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="145.01,220.45 145.88,225.37 144.5,225.62 143.63,220.69" fill="#6d7a96" opacity="0.28"/>
+    <rect x="126.92" y="222" width="2.17" height="9" fill="#55e6ff" opacity="0.72"/>
+    <polygon points="112.37,220.69 111.5,225.62 110.12,225.37 110.99,220.45" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="96.51,216.57 94.8,221.27 93.48,220.79 95.19,216.09" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="81.61,209.76 79.11,214.09 77.89,213.39 80.39,209.06" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="68.11,200.46 64.9,204.29 63.83,203.39 67.04,199.56" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="56.44,188.96 52.61,192.17 51.71,191.1 55.54,187.89" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="46.94,175.61 42.61,178.11 41.91,176.89 46.24,174.39" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="39.91,160.81 35.21,162.52 34.73,161.2 39.43,159.49" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="35.55,145.01 30.63,145.88 30.38,144.5 35.31,143.63" fill="#6d7a96" opacity="0.28"/>
+    <rect x="25" y="126.92" width="9" height="2.17" fill="#55e6ff" opacity="0.72"/>
+    <polygon points="35.31,112.37 30.38,111.5 30.63,110.12 35.55,110.99" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="39.43,96.51 34.73,94.8 35.21,93.48 39.91,95.19" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="46.24,81.61 41.91,79.11 42.61,77.89 46.94,80.39" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="55.54,68.11 51.71,64.9 52.61,63.83 56.44,67.04" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="67.04,56.44 63.83,52.61 64.9,51.71 68.11,55.54" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="80.39,46.94 77.89,42.61 79.11,41.91 81.61,46.24" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="95.19,39.91 93.48,35.21 94.8,34.73 96.51,39.43" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="110.99,35.55 110.12,30.63 111.5,30.38 112.37,35.31" fill="#6d7a96" opacity="0.28"/>
+    <rect x="126.91" y="25" width="2.17" height="9" fill="#55e6ff" opacity="0.72"/>
+    <polygon points="143.63,35.31 144.5,30.38 145.88,30.63 145.01,35.55" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="159.49,39.43 161.2,34.73 162.52,35.21 160.81,39.91" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="174.39,46.24 176.89,41.91 178.11,42.61 175.61,46.94" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="187.89,55.54 191.1,51.71 192.17,52.61 188.96,56.44" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="199.56,67.04 203.39,63.83 204.29,64.9 200.46,68.11" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="209.06,80.39 213.39,77.89 214.09,79.11 209.76,81.61" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="216.09,95.19 220.79,93.48 221.27,94.8 216.57,96.51" fill="#6d7a96" opacity="0.28"/>
+    <polygon points="220.45,110.99 225.37,110.12 225.62,111.5 220.69,112.37" fill="#6d7a96" opacity="0.28"/>
+    <path d="M177.33 57.55 C196.02 70.63 208.74 90.6 212.7 113.07 C216.66 135.53 211.53 158.65 198.45 177.33 L195.17 175.03 C221.14 137.93 212.13 86.8 175.03 60.83 Z" fill="url(#vc_emblem_qa_linear-gradient-4)" opacity="0.88"/>
+    <path d="M78.67 198.45 C59.98 185.37 47.26 165.4 43.3 142.93 C39.34 120.47 44.47 97.35 57.55 78.67 L60.83 80.97 C34.86 118.07 43.87 169.2 80.97 195.17 Z" fill="url(#vc_emblem_qa_linear-gradient-5)" opacity="0.55"/>
+    <path d="M128 62 L182 82 L182 126 C182 158 159 180 128 193 C97 180 74 158 74 126 L74 82 Z" fill="#0f243b"/>
+    <path d="M128 58 L186 79.5 L186 126 C186 160.5 161.5 184 128 197.5 C94.5 184 70 160.5 70 126 L70 79.5 Z M128 65 L77 84 L77 126 C77 156 98.5 176.8 128 189.2 C157.5 176.8 179 156 179 126 L179 84 Z" fill="url(#vc_emblem_qa_linear-gradient-6)" fill-rule="evenodd"/>
+    <path d="M128 73 L172 89.5 L172 125 C172 151 153 169 128 179.5 C103 169 84 151 84 125 L84 89.5 Z M128 77.5 L88.5 92.5 L88.5 125 C88.5 148 105.5 164.2 128 174 C150.5 164.2 167.5 148 167.5 125 L167.5 92.5 Z" fill="url(#vc_emblem_qa_linear-gradient-7)" fill-rule="evenodd" opacity="0.88"/>
+    <rect x="64" y="126" width="128" height="2" fill="#55e6ff" opacity="0.48"/>
+    <rect x="127" y="68" width="2" height="120" fill="#477bff" opacity="0.28"/>
+    <polygon points="103,126 118,141 154,103 163,112 118,159 94,135" fill="#55e6ff"/>
+    <polygon points="103,126 118,141 154,103 157,106 118,147 100,129" fill="#e9ecf5" opacity="0.9"/>
+    <path d="M66 28 L165 28 L66 155 L66 66 C59.21 54.24 59.21 39.76 66 28 Z" fill="url(#vc_emblem_qa_linear-gradient-8)"/>
+  </g>
+</svg>

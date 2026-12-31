@@ -1,0 +1,24 @@
+[
+  {
+    "command": "comp.new",
+    "params": {
+      "name": "HeroStageComp",
+      "width": 800,
+      "height": 800,
+      "frameRate": 60,
+      "duration": 4.0,
+      "background": "#070912",
+      "open": true
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "paths": [
+        "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\hero-stage-rings-frames\\frame_00001.png"
+      ],
+      "sequence": true,
+      "frameRate": 60
+    }
+  }
+]

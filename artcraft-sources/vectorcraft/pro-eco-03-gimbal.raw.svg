@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <defs>
+    <linearGradient id="gMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A5C88"/>
+      <stop offset="45%" stop-color="#1E2C50"/>
+      <stop offset="100%" stop-color="#6075A8"/>
+    </linearGradient>
+    <linearGradient id="gGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#55E6FF"/>
+      <stop offset="50%" stop-color="#477BFF"/>
+      <stop offset="100%" stop-color="#9565FF"/>
+    </linearGradient>
+    <linearGradient id="lugGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCE4F7"/>
+      <stop offset="50%" stop-color="#6B7EA8"/>
+      <stop offset="100%" stop-color="#222E4D"/>
+    </linearGradient>
+  </defs>
+  <path d="M 553.99 248.00 A 224.00 224.00 0 0 1 222.09 536.51 L 230.10 526.27 A 211.00 211.00 0 0 0 542.73 254.50 Z" fill="url(#gMetal)"/><path d="M 553.99 248.00 A 224.00 224.00 0 0 1 222.09 536.51 L 223.94 534.15 A 221.00 221.00 0 0 0 551.39 249.50 Z" fill="#E9ECF5" opacity="0.85"/><path d="M 166.01 472.00 A 224.00 224.00 0 0 1 497.91 183.49 L 489.90 193.73 A 211.00 211.00 0 0 0 177.27 465.50 Z" fill="url(#gMetal)"/><path d="M 166.01 472.00 A 224.00 224.00 0 0 1 497.91 183.49 L 496.06 185.85 A 221.00 221.00 0 0 0 168.61 470.50 Z" fill="#55E6FF" opacity="0.85"/><path d="M 562.87 395.77 A 206.00 206.00 0 0 1 289.54 553.58 L 290.74 550.29 A 202.50 202.50 0 0 0 559.42 395.16 Z" fill="url(#gGlow)" opacity="0.95"/><path d="M 157.13 324.23 A 206.00 206.00 0 0 1 430.46 166.42 L 429.26 169.71 A 202.50 202.50 0 0 0 160.58 324.84 Z" fill="url(#gGlow)" opacity="0.95"/><polygon points="558.00,351.00 592.00,353.52 592.00,366.48 558.00,369.00" fill="url(#lugGrad)"/><circle cx="576.00" cy="360.00" r="4.5" fill="#0B1120"/><circle cx="576.00" cy="360.00" r="2.2" fill="#55E6FF"/><polygon points="369.00,558.00 366.48,592.00 353.52,592.00 351.00,558.00" fill="url(#lugGrad)"/><circle cx="360.00" cy="576.00" r="4.5" fill="#0B1120"/><circle cx="360.00" cy="576.00" r="2.2" fill="#55E6FF"/><polygon points="162.00,369.00 128.00,366.48 128.00,353.52 162.00,351.00" fill="url(#lugGrad)"/><circle cx="144.00" cy="360.00" r="4.5" fill="#0B1120"/><circle cx="144.00" cy="360.00" r="2.2" fill="#55E6FF"/><polygon points="351.00,162.00 353.52,128.00 366.48,128.00 369.00,162.00" fill="url(#lugGrad)"/><circle cx="360.00" cy="144.00" r="4.5" fill="#0B1120"/><circle cx="360.00" cy="144.00" r="2.2" fill="#55E6FF"/>
+</svg>

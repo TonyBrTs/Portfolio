@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <defs>
+    <linearGradient id="hexOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9ECF5" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#477BFF"/>
+      <stop offset="72%" stop-color="#9565FF"/>
+      <stop offset="100%" stop-color="#55E6FF"/>
+    </linearGradient>
+    <linearGradient id="facetA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#274078" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D162B" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="facetB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2C1D54" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#090E1D" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="facetC" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#132E47" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#1A2C56" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="diamondCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BDF4FF"/>
+      <stop offset="48%" stop-color="#55E6FF"/>
+      <stop offset="100%" stop-color="#477BFF"/>
+    </linearGradient>
+  </defs>
+  <!-- Machined octagonal outer flange -->
+  <polygon points="360,224 478,292 478,428 360,496 242,428 242,292" fill="#0B1122"/>
+  <!-- 3D shaded smoked-glass crystal facets -->
+  <polygon points="360,234 469,297 360,360" fill="url(#facetC)"/>
+  <polygon points="469,297 469,423 360,360" fill="url(#facetB)"/>
+  <polygon points="469,423 360,486 360,360" fill="#0A1021"/>
+  <polygon points="360,486 251,423 360,360" fill="url(#facetA)"/>
+  <polygon points="251,423 251,297 360,360" fill="#121E3B"/>
+  <polygon points="251,297 360,234 360,360" fill="#21386C"/>
+  <!-- Outer precision beveled chrome/electric frame -->
+  <path fill="url(#hexOuter)" fill-rule="evenodd" d="M360 222 L480 291 V429 L360 498 L240 429 V291 Z M360 232 L249 296 V424 L360 488 L471 424 V296 Z"/>
+  <!-- Internal facet specular ridge hairlines -->
+  <polygon points="360,232 361.5,232 361.5,488 360,488" fill="#E9ECF5" opacity="0.2"/>
+  <polygon points="249,296 250.5,295 471,423 469.5,424.5" fill="#55E6FF" opacity="0.22"/>
+  <polygon points="471,296 469.5,295 249,423 250.5,424.5" fill="#9565FF" opacity="0.22"/>
+  <!-- Suspended inner diamond energy prism -->
+  <polygon points="360,282 414,360 360,438 306,360" fill="#0B1630" opacity="0.9"/>
+  <polygon points="360,288 408,360 360,360" fill="#477BFF" opacity="0.35"/>
+  <polygon points="360,288 312,360 360,360" fill="#55E6FF" opacity="0.45"/>
+  <path fill="url(#diamondCore)" fill-rule="evenodd" d="M360 278 L418 360 L360 442 L302 360 Z M360 288 L310 360 L360 432 L410 360 Z"/>
+  <!-- Center refractive singularity -->
+  <circle cx="360" cy="360" r="14" fill="#55E6FF"/>
+  <circle cx="360" cy="360" r="7" fill="#FFFFFF"/>
+</svg>

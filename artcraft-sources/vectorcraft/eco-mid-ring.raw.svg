@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <defs>
+    <linearGradient id="bevel" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#55E6FF" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#9565FF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#477BFF" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bevel)" fill-rule="evenodd" d="M260 110 A150 150 0 1 0 260 410 A150 150 0 1 0 260 110 Z M260 120 A140 140 0 1 1 260 400 A140 140 0 1 1 260 120 Z" opacity="0.78"/>
+  <polygon points="260,96 268,112 252,112" fill="#55E6FF"/>
+  <polygon points="260,424 268,408 252,408" fill="#9565FF"/>
+  <polygon points="96,260 112,252 112,268" fill="#477BFF"/>
+  <polygon points="424,260 408,252 408,268" fill="#E9ECF5" opacity="0.85"/>
+</svg>

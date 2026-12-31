@@ -43,3 +43,7 @@ next-env.d.ts
 #.bat
 *.bat
 
+# ArtCraft intermediate PNG frame sequences & visual check previews (keep editable .vectorcraft/.anicraft/.ecproj)
+artcraft-sources/anicraft/*-frames/
+artcraft-sources/previews/
+

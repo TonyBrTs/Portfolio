@@ -1,0 +1,1653 @@
+{
+  "savedBy": "0.27.0",
+  "activeComp": 1,
+  "openComps": [
+    1
+  ],
+  "schema": 2,
+  "settings": {
+    "bit_depth": "Bpc8",
+    "linearize": false,
+    "working_space": null,
+    "blend_linear": false,
+    "time_display": "Timecode",
+    "frame_start": 0,
+    "audio_sample_rate": 48000,
+    "gpu_acceleration": true,
+    "color_engine": "Adobe",
+    "hdr": "Clip",
+    "output_space": null,
+    "working_gamma": 2.2
+  },
+  "items": {
+    "1": {
+      "id": 1,
+      "name": "tech-ecosystem_Comp",
+      "label": "Sandstone",
+      "comment": "",
+      "parent": null,
+      "kind": {
+        "type": "Comp",
+        "width": 720,
+        "height": 720,
+        "pixel_aspect": 1.0,
+        "frame_rate": {
+          "num": 60,
+          "den": 1
+        },
+        "duration": 1016064000000,
+        "display_start": 0,
+        "background": [
+          0.02745098,
+          0.03529412,
+          0.07058824
+        ],
+        "work_area": [
+          0,
+          1016064000000
+        ],
+        "layers": [
+          {
+            "id": 3,
+            "name": "frame_[00001-00240].png",
+            "source": {
+              "type": "Footage",
+              "item": 2
+            },
+            "label": "Lavender",
+            "comment": "",
+            "start_time": 0,
+            "in_point": 0,
+            "out_point": 1016064000000,
+            "stretch": 100.0,
+            "switches": {
+              "video": true,
+              "audio": true,
+              "solo": false,
+              "locked": false,
+              "shy": false,
+              "collapse": false,
+              "quality": "Best",
+              "sampling": "Bilinear",
+              "effects": true,
+              "frame_blend": "Off",
+              "motion_blur": false,
+              "adjustment": false,
+              "three_d": false,
+              "guide": false
+            },
+            "blend_mode": "Normal",
+            "preserve_transparency": false,
+            "track_matte": null,
+            "parent": null,
+            "markers": [],
+            "auto_orient": "Off",
+            "props": {
+              "uid": 4,
+              "match": "layer",
+              "name": "frame_[00001-00240].png",
+              "kind": {
+                "kind": "Plain"
+              },
+              "enabled": true,
+              "children": [
+                {
+                  "node": "Group",
+                  "uid": 5,
+                  "match": "masks",
+                  "name": "Masks",
+                  "kind": {
+                    "kind": "Plain"
+                  },
+                  "enabled": true,
+                  "children": []
+                },
+                {
+                  "node": "Group",
+                  "uid": 6,
+                  "match": "effects",
+                  "name": "Effects",
+                  "kind": {
+                    "kind": "Plain"
+                  },
+                  "enabled": true,
+                  "children": []
+                },
+                {
+                  "node": "Group",
+                  "uid": 15,
+                  "match": "transform",
+                  "name": "Transform",
+                  "kind": {
+                    "kind": "Plain"
+                  },
+                  "enabled": true,
+                  "children": [
+                    {
+                      "node": "Prop",
+                      "uid": 7,
+                      "match": "anchor",
+                      "name": "Anchor Point",
+                      "value": {
+                        "t": "Vec3",
+                        "v": [
+                          360.0,
+                          360.0,
+                          0.0
+                        ]
+                      },
+                      "ui": {
+                        "kind": "Point"
+                      },
+                      "spatial": true,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 2,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 8,
+                      "match": "position",
+                      "name": "Position",
+                      "value": {
+                        "t": "Vec3",
+                        "v": [
+                          360.0,
+                          360.0,
+                          0.0
+                        ]
+                      },
+                      "ui": {
+                        "kind": "Point"
+                      },
+                      "spatial": true,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 2,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 9,
+                      "match": "scale",
+                      "name": "Scale",
+                      "value": {
+                        "t": "Vec3",
+                        "v": [
+                          100.0,
+                          100.0,
+                          100.0
+                        ]
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 2,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 10,
+                      "match": "orientation",
+                      "name": "Orientation",
+                      "value": {
+                        "t": "Vec3",
+                        "v": [
+                          0.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "ui": {
+                        "kind": "Angle"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": true,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 11,
+                      "match": "rotationX",
+                      "name": "X Rotation",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 0.0
+                      },
+                      "ui": {
+                        "kind": "Angle"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": true,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 12,
+                      "match": "rotationY",
+                      "name": "Y Rotation",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 0.0
+                      },
+                      "ui": {
+                        "kind": "Angle"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": true,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 13,
+                      "match": "rotation",
+                      "name": "Rotation",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 0.0
+                      },
+                      "ui": {
+                        "kind": "Angle"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 14,
+                      "match": "opacity",
+                      "name": "Opacity",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 100.0
+                      },
+                      "ui": {
+                        "kind": "Slider",
+                        "min": 0.0,
+                        "max": 100.0,
+                        "slider_min": 0.0,
+                        "slider_max": 100.0,
+                        "decimals": 0
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    }
+                  ]
+                },
+                {
+                  "node": "Group",
+                  "uid": 37,
+                  "match": "layerStyles",
+                  "name": "Layer Styles",
+                  "kind": {
+                    "kind": "Plain"
+                  },
+                  "enabled": true,
+                  "children": [
+                    {
+                      "node": "Group",
+                      "uid": 36,
+                      "match": "blendingOptions",
+                      "name": "Blending Options",
+                      "kind": {
+                        "kind": "Plain"
+                      },
+                      "enabled": true,
+                      "children": [
+                        {
+                          "node": "Prop",
+                          "uid": 26,
+                          "match": "globalLightAngle",
+                          "name": "Global Light Angle",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 120.0
+                          },
+                          "ui": {
+                            "kind": "Angle"
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 27,
+                          "match": "globalLightAltitude",
+                          "name": "Global Light Altitude",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 30.0
+                          },
+                          "ui": {
+                            "kind": "Angle"
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Group",
+                          "uid": 28,
+                          "match": "advancedBlending",
+                          "name": "Advanced Blending",
+                          "kind": {
+                            "kind": "Plain"
+                          },
+                          "enabled": true,
+                          "children": [
+                            {
+                              "node": "Prop",
+                              "uid": 29,
+                              "match": "fillOpacity",
+                              "name": "Fill Opacity",
+                              "value": {
+                                "t": "Scalar",
+                                "v": 100.0
+                              },
+                              "ui": {
+                                "kind": "Slider",
+                                "min": 0.0,
+                                "max": 100.0,
+                                "slider_min": 0.0,
+                                "slider_max": 100.0,
+                                "decimals": 0
+                              },
+                              "spatial": false,
+                              "hold_only": false,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            },
+                            {
+                              "node": "Prop",
+                              "uid": 30,
+                              "match": "red",
+                              "name": "Red",
+                              "value": {
+                                "t": "Bool",
+                                "v": true
+                              },
+                              "ui": {
+                                "kind": "Checkbox"
+                              },
+                              "spatial": false,
+                              "hold_only": true,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            },
+                            {
+                              "node": "Prop",
+                              "uid": 31,
+                              "match": "green",
+                              "name": "Green",
+                              "value": {
+                                "t": "Bool",
+                                "v": true
+                              },
+                              "ui": {
+                                "kind": "Checkbox"
+                              },
+                              "spatial": false,
+                              "hold_only": true,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            },
+                            {
+                              "node": "Prop",
+                              "uid": 32,
+                              "match": "blue",
+                              "name": "Blue",
+                              "value": {
+                                "t": "Bool",
+                                "v": true
+                              },
+                              "ui": {
+                                "kind": "Checkbox"
+                              },
+                              "spatial": false,
+                              "hold_only": true,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            },
+                            {
+                              "node": "Prop",
+                              "uid": 33,
+                              "match": "knockout",
+                              "name": "Knockout",
+                              "value": {
+                                "t": "Enum",
+                                "v": 0
+                              },
+                              "ui": {
+                                "kind": "Popup",
+                                "options": [
+                                  "None",
+                                  "Shallow",
+                                  "Deep"
+                                ]
+                              },
+                              "spatial": false,
+                              "hold_only": true,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            },
+                            {
+                              "node": "Prop",
+                              "uid": 34,
+                              "match": "blendInteriorAsGroup",
+                              "name": "Blend Interior Styles as Group",
+                              "value": {
+                                "t": "Bool",
+                                "v": false
+                              },
+                              "ui": {
+                                "kind": "Checkbox"
+                              },
+                              "spatial": false,
+                              "hold_only": true,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            },
+                            {
+                              "node": "Prop",
+                              "uid": 35,
+                              "match": "useBlendRanges",
+                              "name": "Use Blend Ranges from Source",
+                              "value": {
+                                "t": "Bool",
+                                "v": true
+                              },
+                              "ui": {
+                                "kind": "Checkbox"
+                              },
+                              "spatial": false,
+                              "hold_only": true,
+                              "three_d_only": false,
+                              "two_d_only": false,
+                              "shown_dims": 0,
+                              "static_only": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "Group",
+                      "uid": 51,
+                      "match": "dropShadow",
+                      "name": "Drop Shadow",
+                      "kind": {
+                        "kind": "Plain"
+                      },
+                      "enabled": true,
+                      "children": [
+                        {
+                          "node": "Prop",
+                          "uid": 52,
+                          "match": "blendMode",
+                          "name": "Blend Mode",
+                          "value": {
+                            "t": "Enum",
+                            "v": 3
+                          },
+                          "ui": {
+                            "kind": "Popup",
+                            "options": [
+                              "Normal",
+                              "Dissolve",
+                              "Darken",
+                              "Multiply",
+                              "Color Burn",
+                              "Linear Burn",
+                              "Darker Color",
+                              "Lighten",
+                              "Screen",
+                              "Color Dodge",
+                              "Linear Dodge (Add)",
+                              "Lighter Color",
+                              "Overlay",
+                              "Soft Light",
+                              "Hard Light",
+                              "Vivid Light",
+                              "Linear Light",
+                              "Pin Light",
+                              "Hard Mix",
+                              "Difference",
+                              "Exclusion",
+                              "Subtract",
+                              "Divide",
+                              "Hue",
+                              "Saturation",
+                              "Color",
+                              "Luminosity"
+                            ]
+                          },
+                          "spatial": false,
+                          "hold_only": true,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 53,
+                          "match": "color",
+                          "name": "Color",
+                          "value": {
+                            "t": "Color",
+                            "v": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              1.0
+                            ]
+                          },
+                          "ui": {
+                            "kind": "Color"
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 54,
+                          "match": "opacity",
+                          "name": "Opacity",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 22.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 55,
+                          "match": "useGlobalLight",
+                          "name": "Use Global Light",
+                          "value": {
+                            "t": "Bool",
+                            "v": false
+                          },
+                          "ui": {
+                            "kind": "Checkbox"
+                          },
+                          "spatial": false,
+                          "hold_only": true,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 56,
+                          "match": "angle",
+                          "name": "Angle",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 120.0
+                          },
+                          "ui": {
+                            "kind": "Angle"
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 57,
+                          "match": "distance",
+                          "name": "Distance",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 10.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 30000.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 1
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 58,
+                          "match": "spread",
+                          "name": "Spread",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 0.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 59,
+                          "match": "size",
+                          "name": "Size",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 18.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 250.0,
+                            "slider_min": 0.0,
+                            "slider_max": 250.0,
+                            "decimals": 1
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 60,
+                          "match": "noise",
+                          "name": "Noise",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 0.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 61,
+                          "match": "knocksOut",
+                          "name": "Layer Knocks Out Drop Shadow",
+                          "value": {
+                            "t": "Bool",
+                            "v": true
+                          },
+                          "ui": {
+                            "kind": "Checkbox"
+                          },
+                          "spatial": false,
+                          "hold_only": true,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        }
+                      ]
+                    },
+                    {
+                      "node": "Group",
+                      "uid": 38,
+                      "match": "outerGlow",
+                      "name": "Outer Glow",
+                      "kind": {
+                        "kind": "Plain"
+                      },
+                      "enabled": true,
+                      "children": [
+                        {
+                          "node": "Prop",
+                          "uid": 39,
+                          "match": "blendMode",
+                          "name": "Blend Mode",
+                          "value": {
+                            "t": "Enum",
+                            "v": 8
+                          },
+                          "ui": {
+                            "kind": "Popup",
+                            "options": [
+                              "Normal",
+                              "Dissolve",
+                              "Darken",
+                              "Multiply",
+                              "Color Burn",
+                              "Linear Burn",
+                              "Darker Color",
+                              "Lighten",
+                              "Screen",
+                              "Color Dodge",
+                              "Linear Dodge (Add)",
+                              "Lighter Color",
+                              "Overlay",
+                              "Soft Light",
+                              "Hard Light",
+                              "Vivid Light",
+                              "Linear Light",
+                              "Pin Light",
+                              "Hard Mix",
+                              "Difference",
+                              "Exclusion",
+                              "Subtract",
+                              "Divide",
+                              "Hue",
+                              "Saturation",
+                              "Color",
+                              "Luminosity"
+                            ]
+                          },
+                          "spatial": false,
+                          "hold_only": true,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 40,
+                          "match": "opacity",
+                          "name": "Opacity",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 32.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 41,
+                          "match": "noise",
+                          "name": "Noise",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 0.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 42,
+                          "match": "colorType",
+                          "name": "Color Type",
+                          "value": {
+                            "t": "Enum",
+                            "v": 0
+                          },
+                          "ui": {
+                            "kind": "Popup",
+                            "options": [
+                              "Color",
+                              "Gradient"
+                            ]
+                          },
+                          "spatial": false,
+                          "hold_only": true,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 43,
+                          "match": "color",
+                          "name": "Color",
+                          "value": {
+                            "t": "Color",
+                            "v": [
+                              0.27843138575553894,
+                              0.48235294222831726,
+                              1.0,
+                              1.0
+                            ]
+                          },
+                          "ui": {
+                            "kind": "Color"
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 44,
+                          "match": "colors",
+                          "name": "Colors",
+                          "value": {
+                            "t": "Gradient",
+                            "v": {
+                              "colors": [
+                                [
+                                  0.0,
+                                  [
+                                    1.0,
+                                    1.0,
+                                    0.74509805,
+                                    1.0
+                                  ]
+                                ],
+                                [
+                                  1.0,
+                                  [
+                                    1.0,
+                                    1.0,
+                                    0.74509805,
+                                    1.0
+                                  ]
+                                ]
+                              ],
+                              "opacities": [
+                                [
+                                  0.0,
+                                  1.0
+                                ],
+                                [
+                                  1.0,
+                                  0.0
+                                ]
+                              ]
+                            }
+                          },
+                          "ui": {
+                            "kind": "Gradient"
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 45,
+                          "match": "gradientSmoothness",
+                          "name": "Gradient Smoothness",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 100.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 46,
+                          "match": "technique",
+                          "name": "Technique",
+                          "value": {
+                            "t": "Enum",
+                            "v": 0
+                          },
+                          "ui": {
+                            "kind": "Popup",
+                            "options": [
+                              "Softer",
+                              "Precise"
+                            ]
+                          },
+                          "spatial": false,
+                          "hold_only": true,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 47,
+                          "match": "spread",
+                          "name": "Spread",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 0.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 48,
+                          "match": "size",
+                          "name": "Size",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 24.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 250.0,
+                            "slider_min": 0.0,
+                            "slider_max": 250.0,
+                            "decimals": 1
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 49,
+                          "match": "range",
+                          "name": "Range",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 50.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 1.0,
+                            "max": 100.0,
+                            "slider_min": 1.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        },
+                        {
+                          "node": "Prop",
+                          "uid": 50,
+                          "match": "jitter",
+                          "name": "Jitter",
+                          "value": {
+                            "t": "Scalar",
+                            "v": 0.0
+                          },
+                          "ui": {
+                            "kind": "Slider",
+                            "min": 0.0,
+                            "max": 100.0,
+                            "slider_min": 0.0,
+                            "slider_max": 100.0,
+                            "decimals": 0
+                          },
+                          "spatial": false,
+                          "hold_only": false,
+                          "three_d_only": false,
+                          "two_d_only": false,
+                          "shown_dims": 0,
+                          "static_only": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "Group",
+                  "uid": 16,
+                  "match": "materialOptions",
+                  "name": "Material Options",
+                  "kind": {
+                    "kind": "Plain"
+                  },
+                  "enabled": true,
+                  "children": [
+                    {
+                      "node": "Prop",
+                      "uid": 17,
+                      "match": "castsShadows",
+                      "name": "Casts Shadows",
+                      "value": {
+                        "t": "Enum",
+                        "v": 0
+                      },
+                      "ui": {
+                        "kind": "Popup",
+                        "options": [
+                          "Off",
+                          "On",
+                          "Only"
+                        ]
+                      },
+                      "spatial": false,
+                      "hold_only": true,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 18,
+                      "match": "lightTransmission",
+                      "name": "Light Transmission",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 0.0
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 19,
+                      "match": "acceptsShadows",
+                      "name": "Accepts Shadows",
+                      "value": {
+                        "t": "Enum",
+                        "v": 1
+                      },
+                      "ui": {
+                        "kind": "Popup",
+                        "options": [
+                          "Off",
+                          "On",
+                          "Only"
+                        ]
+                      },
+                      "spatial": false,
+                      "hold_only": true,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 20,
+                      "match": "acceptsLights",
+                      "name": "Accepts Lights",
+                      "value": {
+                        "t": "Bool",
+                        "v": true
+                      },
+                      "ui": {
+                        "kind": "Checkbox"
+                      },
+                      "spatial": false,
+                      "hold_only": true,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 21,
+                      "match": "ambient",
+                      "name": "Ambient",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 100.0
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 22,
+                      "match": "diffuse",
+                      "name": "Diffuse",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 50.0
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 23,
+                      "match": "specularIntensity",
+                      "name": "Specular Intensity",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 50.0
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 24,
+                      "match": "specularShininess",
+                      "name": "Specular Shininess",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 5.0
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    },
+                    {
+                      "node": "Prop",
+                      "uid": 25,
+                      "match": "metal",
+                      "name": "Metal",
+                      "value": {
+                        "t": "Scalar",
+                        "v": 100.0
+                      },
+                      "ui": {
+                        "kind": "Percent"
+                      },
+                      "spatial": false,
+                      "hold_only": false,
+                      "three_d_only": false,
+                      "two_d_only": false,
+                      "shown_dims": 0,
+                      "static_only": false
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "markers": [],
+        "shutter_angle": 180.0,
+        "shutter_phase": -90.0,
+        "motion_blur_samples": 16,
+        "motion_blur_adaptive_limit": 128,
+        "renderer": "Classic3D",
+        "hide_shy": false,
+        "enable_motion_blur": true,
+        "enable_frame_blending": true,
+        "draft_3d": false,
+        "preserve_frame_rate": false,
+        "preserve_resolution": false,
+        "poster_time": 0,
+        "global_light": {
+          "angle": {
+            "uid": 0,
+            "match": "globalLightAngle",
+            "name": "Global Light Angle",
+            "value": {
+              "t": "Scalar",
+              "v": 120.0
+            },
+            "ui": {
+              "kind": "Angle"
+            },
+            "spatial": false,
+            "hold_only": false,
+            "three_d_only": false,
+            "two_d_only": false,
+            "shown_dims": 0,
+            "static_only": false
+          },
+          "altitude": {
+            "uid": 0,
+            "match": "globalLightAltitude",
+            "name": "Global Light Altitude",
+            "value": {
+              "t": "Scalar",
+              "v": 30.0
+            },
+            "ui": {
+              "kind": "Angle"
+            },
+            "spatial": false,
+            "hold_only": false,
+            "three_d_only": false,
+            "two_d_only": false,
+            "shown_dims": 0,
+            "static_only": false
+          }
+        }
+      }
+    },
+    "2": {
+      "id": 2,
+      "name": "frame_[00001-00240].png",
+      "label": "Lavender",
+      "comment": "",
+      "parent": null,
+      "kind": {
+        "type": "Footage",
+        "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00001.png",
+        "kind": "Sequence",
+        "width": 720,
+        "height": 720,
+        "pixel_aspect": 1.0,
+        "frame_rate": {
+          "num": 60,
+          "den": 1
+        },
+        "native_rate": null,
+        "duration": 1016064000000,
+        "has_video": true,
+        "has_audio": false,
+        "alpha": "Straight",
+        "premul_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "loop_count": 1,
+        "codec": "PNG",
+        "missing": false,
+        "sequence": [
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00001.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00002.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00003.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00004.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00005.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00006.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00007.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00008.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00009.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00010.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00011.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00012.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00013.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00014.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00015.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00016.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00017.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00018.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00019.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00020.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00021.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00022.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00023.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00024.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00025.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00026.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00027.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00028.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00029.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00030.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00031.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00032.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00033.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00034.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00035.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00036.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00037.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00038.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00039.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00040.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00041.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00042.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00043.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00044.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00045.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00046.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00047.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00048.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00049.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00050.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00051.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00052.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00053.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00054.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00055.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00056.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00057.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00058.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00059.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00060.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00061.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00062.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00063.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00064.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00065.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00066.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00067.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00068.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00069.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00070.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00071.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00072.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00073.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00074.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00075.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00076.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00077.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00078.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00079.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00080.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00081.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00082.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00083.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00084.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00085.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00086.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00087.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00088.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00089.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00090.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00091.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00092.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00093.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00094.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00095.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00096.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00097.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00098.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00099.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00100.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00101.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00102.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00103.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00104.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00105.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00106.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00107.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00108.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00109.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00110.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00111.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00112.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00113.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00114.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00115.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00116.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00117.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00118.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00119.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00120.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00121.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00122.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00123.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00124.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00125.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00126.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00127.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00128.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00129.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00130.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00131.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00132.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00133.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00134.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00135.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00136.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00137.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00138.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00139.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00140.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00141.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00142.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00143.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00144.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00145.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00146.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00147.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00148.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00149.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00150.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00151.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00152.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00153.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00154.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00155.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00156.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00157.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00158.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00159.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00160.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00161.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00162.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00163.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00164.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00165.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00166.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00167.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00168.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00169.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00170.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00171.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00172.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00173.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00174.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00175.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00176.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00177.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00178.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00179.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00180.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00181.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00182.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00183.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00184.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00185.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00186.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00187.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00188.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00189.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00190.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00191.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00192.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00193.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00194.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00195.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00196.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00197.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00198.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00199.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00200.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00201.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00202.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00203.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00204.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00205.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00206.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00207.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00208.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00209.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00210.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00211.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00212.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00213.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00214.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00215.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00216.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00217.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00218.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00219.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00220.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00221.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00222.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00223.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00224.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00225.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00226.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00227.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00228.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00229.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00230.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00231.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00232.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00233.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00234.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00235.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00236.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00237.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00238.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00239.png",
+          "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00240.png"
+        ]
+      }
+    }
+  },
+  "next_id": 62
+}

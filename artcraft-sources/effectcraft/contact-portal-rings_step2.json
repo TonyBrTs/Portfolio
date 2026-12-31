@@ -1,0 +1,21 @@
+[
+  {
+    "command": "layer.addItem",
+    "params": {
+      "item": 2,
+      "position": [
+        360,
+        360
+      ],
+      "time": 0
+    }
+  },
+  {
+    "command": "layer.style.outerGlow",
+    "params": {}
+  },
+  {
+    "command": "layer.style.dropShadow",
+    "params": {}
+  }
+]

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="720" viewBox="0 0 720 720">
+  <defs>
+    <linearGradient id="vc_pro_portal_02_inner_linear-gradient-1" x1="427.74" y1="427.74" x2="637.5" y2="637.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="0.5" stop-color="#9565ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_portal_02_inner_linear-gradient-2" x1="82.5" y1="427.74" x2="292.26" y2="637.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="0.5" stop-color="#9565ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_portal_02_inner_linear-gradient-3" x1="82.5" y1="82.5" x2="292.26" y2="292.26" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="0.5" stop-color="#9565ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_portal_02_inner_linear-gradient-4" x1="427.74" y1="82.5" x2="637.5" y2="292.26" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55e6ff"/>
+      <stop offset="0.5" stop-color="#9565ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+  </defs>
+  <title>pro-portal-02-inner.raw.svg</title>
+  <g id="vc_pro_portal_02_inner_Layer_1" data-name="Layer 1">
+    <path d="M360 66 C197.63 66 66 197.63 66 360 C66 522.37 197.63 654 360 654 C522.37 654 654 522.37 654 360 C654 197.63 522.37 66 360 66 Z M360 68 C521.27 68 652 198.73 652 360 C652 521.27 521.27 652 360 652 C198.73 652 68 521.27 68 360 C68 198.73 198.73 68 360 68 Z" fill="#477bff" fill-rule="evenodd" opacity="0.24"/>
+    <path d="M637.5 429.19 C611.92 531.8 531.8 611.92 429.19 637.5 L427.74 631.68 C528.2 606.63 606.63 528.2 631.68 427.74 Z" fill="url(#vc_pro_portal_02_inner_linear-gradient-1)" opacity="0.9"/>
+    <circle cx="643" cy="360" r="5.5" fill="#55e6ff"/>
+    <circle cx="643" cy="360" r="2.4" fill="#ffffff"/>
+    <path d="M290.81 637.5 C188.2 611.92 108.08 531.8 82.5 429.19 L88.32 427.74 C113.37 528.2 191.8 606.63 292.26 631.68 Z" fill="url(#vc_pro_portal_02_inner_linear-gradient-2)" opacity="0.9"/>
+    <circle cx="360" cy="643" r="5.5" fill="#55e6ff"/>
+    <circle cx="360" cy="643" r="2.4" fill="#ffffff"/>
+    <path d="M82.5 290.81 C108.08 188.2 188.2 108.08 290.81 82.5 L292.26 88.32 C191.8 113.37 113.37 191.8 88.32 292.26 Z" fill="url(#vc_pro_portal_02_inner_linear-gradient-3)" opacity="0.9"/>
+    <circle cx="77" cy="360" r="5.5" fill="#55e6ff"/>
+    <circle cx="77" cy="360" r="2.4" fill="#ffffff"/>
+    <path d="M429.19 82.5 C531.8 108.08 611.92 188.2 637.5 290.81 L631.68 292.26 C606.63 191.8 528.2 113.37 427.74 88.32 Z" fill="url(#vc_pro_portal_02_inner_linear-gradient-4)" opacity="0.9"/>
+    <circle cx="360" cy="77" r="5.5" fill="#55e6ff"/>
+    <circle cx="360" cy="77" r="2.4" fill="#ffffff"/>
+  </g>
+</svg>

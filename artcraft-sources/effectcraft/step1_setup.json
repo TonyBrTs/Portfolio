@@ -1,0 +1,24 @@
+[
+  {
+    "command": "comp.new",
+    "params": {
+      "name": "TechEcosystemComp",
+      "width": 520,
+      "height": 520,
+      "frameRate": 60,
+      "duration": 3.0,
+      "background": "#070912",
+      "open": true
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "paths": [
+        "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\tech-ecosystem-frames\\frame_00001.png"
+      ],
+      "sequence": true,
+      "frameRate": 60
+    }
+  }
+]

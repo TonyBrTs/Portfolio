@@ -1,0 +1,24 @@
+[
+  {
+    "command": "comp.new",
+    "params": {
+      "name": "contact-portal-rings_Comp",
+      "width": 720,
+      "height": 720,
+      "frameRate": 60,
+      "duration": 4.0,
+      "background": "#070912",
+      "open": true
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "paths": [
+        "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\anicraft\\contact-portal-rings-frames\\frame_00001.png"
+      ],
+      "sequence": true,
+      "frameRate": 60
+    }
+  }
+]

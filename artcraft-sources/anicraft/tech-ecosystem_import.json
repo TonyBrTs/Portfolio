@@ -1,0 +1,47 @@
+[
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-eco-01-chassis.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-eco-02-stator.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-eco-03-gimbal.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-eco-04-satellites.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-eco-05-core.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  }
+]

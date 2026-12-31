@@ -1,0 +1,227 @@
+[
+  {
+    "cmd": "layer.delete",
+    "params": {
+      "layer": 1
+    }
+  },
+  {
+    "cmd": "timeline.create_motion_tween",
+    "params": {
+      "layer": 2,
+      "frame": 0
+    }
+  },
+  {
+    "cmd": "timeline.resize_span",
+    "params": {
+      "layer": 2,
+      "frame": 0,
+      "frames": 240,
+      "scale_keys": false
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 2,
+      "frame": 0,
+      "property": "rotation",
+      "value": 0
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 2,
+      "frame": 239,
+      "property": "rotation",
+      "value": 29.875
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 2,
+      "frame": 0,
+      "property": "rotation",
+      "easing": "Linear"
+    }
+  },
+  {
+    "cmd": "timeline.create_motion_tween",
+    "params": {
+      "layer": 125,
+      "frame": 0
+    }
+  },
+  {
+    "cmd": "timeline.resize_span",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "frames": 240,
+      "scale_keys": false
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "property": "rotation",
+      "value": 0
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 239,
+      "property": "rotation",
+      "value": -179.25
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "property": "rotation",
+      "easing": "Linear"
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "property": "scale_x",
+      "value": 100
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 120,
+      "property": "scale_x",
+      "value": 102.2
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 239,
+      "property": "scale_x",
+      "value": 100
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "property": "scale_y",
+      "value": 100
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 120,
+      "property": "scale_y",
+      "value": 102.2
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 125,
+      "frame": 239,
+      "property": "scale_y",
+      "value": 100
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "property": "scale_x",
+      "easing": "QuadInOut"
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 125,
+      "frame": 120,
+      "property": "scale_x",
+      "easing": "QuadInOut"
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 125,
+      "frame": 0,
+      "property": "scale_y",
+      "easing": "QuadInOut"
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 125,
+      "frame": 120,
+      "property": "scale_y",
+      "easing": "QuadInOut"
+    }
+  },
+  {
+    "cmd": "timeline.create_motion_tween",
+    "params": {
+      "layer": 154,
+      "frame": 0
+    }
+  },
+  {
+    "cmd": "timeline.resize_span",
+    "params": {
+      "layer": 154,
+      "frame": 0,
+      "frames": 240,
+      "scale_keys": false
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 154,
+      "frame": 0,
+      "property": "rotation",
+      "value": 0
+    }
+  },
+  {
+    "cmd": "motion.set_key",
+    "params": {
+      "layer": 154,
+      "frame": 239,
+      "property": "rotation",
+      "value": 358.5
+    }
+  },
+  {
+    "cmd": "motion.set_ease",
+    "params": {
+      "layer": 154,
+      "frame": 0,
+      "property": "rotation",
+      "easing": "Linear"
+    }
+  }
+]

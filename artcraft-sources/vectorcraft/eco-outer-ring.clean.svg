@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="520" viewBox="0 0 520 520">
+  <defs>
+    <linearGradient id="vc_eco_outer_ring_linear-gradient-1" x1="36" y1="36" x2="484" y2="484" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5" stop-opacity="0.72"/>
+      <stop offset="0.35" stop-color="#477bff" stop-opacity="0.88"/>
+      <stop offset="0.7" stop-color="#9565ff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#55e6ff" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="vc_eco_outer_ring_linear-gradient-2" x1="256" y1="24" x2="270.13" y2="29.14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5"/>
+      <stop offset="1" stop-color="#6d96ff"/>
+    </linearGradient>
+    <linearGradient id="vc_eco_outer_ring_linear-gradient-3" x1="256" y1="474" x2="270.13" y2="479.14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5"/>
+      <stop offset="1" stop-color="#6d96ff"/>
+    </linearGradient>
+    <linearGradient id="vc_eco_outer_ring_linear-gradient-4" x1="24" y1="256" x2="29.14" y2="270.13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5"/>
+      <stop offset="1" stop-color="#6d96ff"/>
+    </linearGradient>
+    <linearGradient id="vc_eco_outer_ring_linear-gradient-5" x1="474" y1="256" x2="479.14" y2="270.13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5"/>
+      <stop offset="1" stop-color="#6d96ff"/>
+    </linearGradient>
+  </defs>
+  <title>eco-outer-ring.raw.svg</title>
+  <g id="vc_eco_outer_ring_Layer_1" data-name="Layer 1">
+    <path d="M260 36 C136.29 36 36 136.29 36 260 C36 383.71 136.29 484 260 484 C383.71 484 484 383.71 484 260 C484 136.29 383.71 36 260 36 Z M260 46 C378.19 46 474 141.81 474 260 C474 378.19 378.19 474 260 474 C141.81 474 46 378.19 46 260 C46 141.81 141.81 46 260 46 Z" fill="url(#vc_eco_outer_ring_linear-gradient-1)" fill-rule="evenodd" opacity="0.7"/>
+    <path d="M260 66 C152.86 66 66 152.86 66 260 C66 367.14 152.86 454 260 454 C367.14 454 454 367.14 454 260 C454 152.86 367.14 66 260 66 Z M260 68.5 C365.76 68.5 451.5 154.24 451.5 260 C451.5 365.76 365.76 451.5 260 451.5 C154.24 451.5 68.5 365.76 68.5 260 C68.5 154.24 154.24 68.5 260 68.5 Z" fill="#e9ecf5" fill-rule="evenodd" opacity="0.16"/>
+    <path d="M259 24 L261 24 C262.66 24 264 25.34 264 27 L264 43 C264 44.66 262.66 46 261 46 L259 46 C257.34 46 256 44.66 256 43 L256 27 C256 25.34 257.34 24 259 24 Z" fill="url(#vc_eco_outer_ring_linear-gradient-2)"/>
+    <path d="M259 474 L261 474 C262.66 474 264 475.34 264 477 L264 493 C264 494.66 262.66 496 261 496 L259 496 C257.34 496 256 494.66 256 493 L256 477 C256 475.34 257.34 474 259 474 Z" fill="url(#vc_eco_outer_ring_linear-gradient-3)"/>
+    <path d="M27 256 L43 256 C44.66 256 46 257.34 46 259 L46 261 C46 262.66 44.66 264 43 264 L27 264 C25.34 264 24 262.66 24 261 L24 259 C24 257.34 25.34 256 27 256 Z" fill="url(#vc_eco_outer_ring_linear-gradient-4)"/>
+    <path d="M477 256 L493 256 C494.66 256 496 257.34 496 259 L496 261 C496 262.66 494.66 264 493 264 L477 264 C475.34 264 474 262.66 474 261 L474 259 C474 257.34 475.34 256 477 256 Z" fill="url(#vc_eco_outer_ring_linear-gradient-5)"/>
+    <circle cx="418" cy="102" r="5" fill="#55e6ff"/>
+    <circle cx="102" cy="418" r="5" fill="#9565ff"/>
+    <circle cx="102" cy="102" r="4" fill="#477bff"/>
+    <circle cx="418" cy="418" r="4" fill="#e9ecf5" opacity="0.75"/>
+  </g>
+</svg>

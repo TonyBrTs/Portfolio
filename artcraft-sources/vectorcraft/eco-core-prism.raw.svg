@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <defs>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E325C" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#10182B" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#221942" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#55E6FF"/>
+      <stop offset="50%" stop-color="#477BFF"/>
+      <stop offset="100%" stop-color="#9565FF"/>
+    </linearGradient>
+  </defs>
+  <polygon points="260,180 329,220 329,300 260,340 191,300 191,220" fill="url(#glass)"/>
+  <path fill="url(#edge)" fill-rule="evenodd" d="M260 176 L333 218 V302 L260 344 L187 302 V218 Z M260 183 L193 221.6 V298.4 L260 337 L327 298.4 V221.6 Z"/>
+  <polygon points="260,214 294,260 260,306 226,260" fill="url(#edge)" opacity="0.28"/>
+  <path fill="#55E6FF" fill-rule="evenodd" opacity="0.88" d="M260 212 L296 260 L260 308 L224 260 Z M260 218 L229 260 L260 302 L291 260 Z"/>
+  <circle cx="260" cy="260" r="10" fill="#55E6FF"/>
+</svg>

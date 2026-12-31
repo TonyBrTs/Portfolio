@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <defs>
+    <linearGradient id="titanium" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9ECF5" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#477BFF" stop-opacity="0.88"/>
+      <stop offset="70%" stop-color="#9565FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#55E6FF" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="notch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9ECF5"/>
+      <stop offset="100%" stop-color="#6D96FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#titanium)" fill-rule="evenodd" d="M260 36 A224 224 0 1 0 260 484 A224 224 0 1 0 260 36 Z M260 46 A214 214 0 1 1 260 474 A214 214 0 1 1 260 46 Z" opacity="0.7"/>
+  <path fill="#E9ECF5" fill-rule="evenodd" opacity="0.16" d="M260 66 A194 194 0 1 0 260 454 A194 194 0 1 0 260 66 Z M260 68.5 A191.5 191.5 0 1 1 260 451.5 A191.5 191.5 0 1 1 260 68.5 Z"/>
+  <rect x="256" y="24" width="8" height="22" rx="3" fill="url(#notch)"/>
+  <rect x="256" y="474" width="8" height="22" rx="3" fill="url(#notch)"/>
+  <rect x="24" y="256" width="22" height="8" rx="3" fill="url(#notch)"/>
+  <rect x="474" y="256" width="22" height="8" rx="3" fill="url(#notch)"/>
+  <circle cx="418" cy="102" r="5" fill="#55E6FF"/>
+  <circle cx="102" cy="418" r="5" fill="#9565FF"/>
+  <circle cx="102" cy="102" r="4" fill="#477BFF"/>
+  <circle cx="418" cy="418" r="4" fill="#E9ECF5" opacity="0.75"/>
+</svg>

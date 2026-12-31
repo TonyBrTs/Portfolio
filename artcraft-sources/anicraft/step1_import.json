@@ -1,0 +1,29 @@
+[
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\eco-outer-ring.clean.svg",
+      "cx": 260,
+      "cy": 260,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\eco-mid-ring.clean.svg",
+      "cx": 260,
+      "cy": 260,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\eco-core-prism.clean.svg",
+      "cx": 260,
+      "cy": 260,
+      "layer": "new"
+    }
+  }
+]

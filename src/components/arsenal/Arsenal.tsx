@@ -1,8 +1,8 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Layers } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { ARSENAL_CATEGORIES, type ArsenalAccent, type ArsenalCategory } from '@/data/technologies';
 import { motionConfig } from '@/lib/motionConfig';
 import { getTechIcon } from '@/utils/techIcons';
@@ -70,6 +70,19 @@ export default function Arsenal() {
   const prefersReducedMotion = useReducedMotion();
   const desktopNodeRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const mobileNodeRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const coreVideoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    const video = coreVideoRef.current;
+    if (!video) return;
+    if (prefersReducedMotion) {
+      video.pause();
+    } else {
+      video.play().catch(() => {
+        // Ignore autoplay restriction errors; poster remains cleanly visible
+      });
+    }
+  }, [prefersReducedMotion]);
 
   const activeCategory: ArsenalCategory = ARSENAL_CATEGORIES[activeIndex] ?? ARSENAL_CATEGORIES[0];
   const activeStyle = ACCENT_STYLES[activeCategory.accent];
@@ -218,36 +231,16 @@ export default function Arsenal() {
                 </svg>
 
                 <div className="flex items-center gap-4 pt-1">
-                  <div className="relative w-12 h-12 shrink-0 flex items-center justify-center">
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 48 48"
-                      className="w-12 h-12 animate-slow-orbit"
-                    >
-                      <circle
-                        cx="24"
-                        cy="24"
-                        r="21"
-                        fill="none"
-                        stroke="rgba(233, 236, 245, 0.16)"
-                        strokeWidth="1"
-                        strokeDasharray="4 4"
-                      />
-                      <circle
-                        cx="24"
-                        cy="24"
-                        r="16"
-                        fill="none"
-                        stroke={activeCategory.accentHex}
-                        strokeWidth="1.5"
-                        strokeDasharray="24 76"
-                        strokeLinecap="round"
-                      />
-                    </svg>
-                    <Layers
-                      aria-hidden="true"
-                      className="w-4 h-4 absolute"
-                      style={{ color: activeCategory.accentHex }}
+                  <div className="relative w-16 h-16 shrink-0 flex items-center justify-center">
+                    <video
+                      src="/assets/videos/tech-ecosystem.webm"
+                      poster="/assets/images/tech-ecosystem-poster.png"
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      preload="metadata"
+                      className="w-16 h-16 object-contain select-none"
                     />
                   </div>
 
@@ -433,56 +426,30 @@ export default function Arsenal() {
                 })}
               </svg>
 
-              {/* Center Rotating Titanium / Glass Geometric Nucleus */}
+              {/* Center ArtCraft EffectCraft 720p RGBA WebM + Smoked-Glass Telemetry Nucleus */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 h-40 flex items-center justify-center"
+                className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[272px] h-[272px] flex items-center justify-center"
               >
-                {/* Rotating geometric outer bezel */}
-                <svg
-                  viewBox="0 0 180 180"
-                  className="absolute inset-0 w-full h-full animate-slow-orbit"
-                >
-                  <circle
-                    cx="90"
-                    cy="90"
-                    r="84"
-                    fill="none"
-                    stroke="rgba(233, 236, 245, 0.14)"
-                    strokeWidth="1"
-                    strokeDasharray="6 6"
-                  />
-                  <circle
-                    cx="90"
-                    cy="90"
-                    r="76"
-                    fill="none"
-                    stroke={activeCategory.accentHex}
-                    strokeWidth="1.75"
-                    strokeDasharray="52 180 28 220"
-                    strokeLinecap="round"
-                  />
-                </svg>
+                {/* EffectCraft-rendered 60fps VP9 RGBA transparent kinetic assembly */}
+                <video
+                  ref={coreVideoRef}
+                  src="/assets/videos/tech-ecosystem.webm"
+                  poster="/assets/images/tech-ecosystem-poster.png"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  className="absolute inset-0 w-full h-full object-contain select-none"
+                />
 
-                {/* Counter-rotating inner precision ring */}
-                <svg
-                  viewBox="0 0 180 180"
-                  className="absolute inset-2 w-[calc(100%-16px)] h-[calc(100%-16px)] animate-slow-orbit-reverse"
-                >
-                  <polygon
-                    points="90,18 148,54 148,126 90,162 32,126 32,54"
-                    fill="none"
-                    stroke="rgba(233, 236, 245, 0.12)"
-                    strokeWidth="1"
-                  />
-                </svg>
-
-                {/* Core smoked-glass telemetry disc */}
+                {/* Compact smoked-glass telemetry pill centered inside the prism */}
                 <div
-                  className="relative w-[118px] h-[118px] rounded-full surface-smoked-glass flex flex-col items-center justify-center text-center px-2 transition-colors duration-300"
+                  className="relative w-[90px] h-[90px] rounded-full bg-midnight/78 backdrop-blur-md border flex flex-col items-center justify-center text-center px-1.5 transition-colors duration-300"
                   style={{
-                    borderColor: `${activeCategory.accentHex}55`,
-                    boxShadow: `inset 0 1px 0 rgba(233, 236, 245, 0.12), 0 0 34px ${activeStyle.softTint}`,
+                    borderColor: `${activeCategory.accentHex}75`,
+                    boxShadow: `inset 0 1px 0 rgba(233, 236, 245, 0.16), 0 0 28px ${activeStyle.softTint}`,
                   }}
                 >
                   <span

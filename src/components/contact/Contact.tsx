@@ -22,6 +22,19 @@ export default function Contact() {
   const prefersReducedMotion = useReducedMotion();
   const [copied, setCopied] = useState(false);
   const copyTimerRef = useRef<number | null>(null);
+  const portalVideoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    const video = portalVideoRef.current;
+    if (!video) return;
+    if (prefersReducedMotion) {
+      video.pause();
+    } else {
+      video.play().catch(() => {
+        // Ignore autoplay restriction errors; poster remains cleanly visible
+      });
+    }
+  }, [prefersReducedMotion]);
 
   // Subtle mouse-move parallax for the titanium portal centerpiece (M14)
   const rawX = useMotionValue(0);
@@ -312,71 +325,29 @@ export default function Contact() {
               }}
             />
 
-            {/* Precision rotating concentric chrome & electric-blue SVG orbital rings */}
+            {/* EffectCraft-rendered 720p 60fps VP9 RGBA precision Vernier & energy aperture rings */}
             <motion.div
               aria-hidden="true"
               style={{ x: ringsX, y: ringsY }}
-              className="pointer-events-none absolute inset-0 flex items-center justify-center"
+              className="pointer-events-none absolute -inset-4 flex items-center justify-center"
             >
-              {/* Outer clockwise orbital ring */}
-              <svg
-                viewBox="0 0 460 460"
-                className="absolute inset-0 h-full w-full animate-slow-orbit"
-                fill="none"
-              >
-                <defs>
-                  <linearGradient id="portalOuterRing" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#55E6FF" stopOpacity="0.65" />
-                    <stop offset="50%" stopColor="#477BFF" stopOpacity="0.22" />
-                    <stop offset="100%" stopColor="#9565FF" stopOpacity="0.55" />
-                  </linearGradient>
-                </defs>
-                <circle
-                  cx="230"
-                  cy="230"
-                  r="222"
-                  stroke="url(#portalOuterRing)"
-                  strokeWidth="1"
-                  strokeDasharray="10 14 44 14"
-                />
-                <circle cx="230" cy="8" r="3" fill="#55E6FF" />
-                <circle cx="230" cy="452" r="2.5" fill="#9565FF" fillOpacity="0.85" />
-              </svg>
-
-              {/* Inner counter-clockwise precision chrome ring */}
-              <svg
-                viewBox="0 0 460 460"
-                className="absolute inset-[6%] h-[88%] w-[88%] animate-slow-orbit-reverse"
-                fill="none"
-              >
-                <circle
-                  cx="230"
-                  cy="230"
-                  r="218"
-                  stroke="rgba(233, 236, 245, 0.2)"
-                  strokeWidth="1"
-                  strokeDasharray="2 10"
-                />
-                <path
-                  d="M 230 12 A 218 218 0 0 1 342 43"
-                  stroke="#477BFF"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                />
-                <path
-                  d="M 230 448 A 218 218 0 0 1 118 417"
-                  stroke="#55E6FF"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeOpacity="0.7"
-                />
-              </svg>
+              <video
+                ref={portalVideoRef}
+                src="/assets/videos/contact-portal-rings.webm"
+                poster="/assets/images/contact-portal-rings-poster.png"
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                className="h-full w-full object-contain select-none"
+              />
             </motion.div>
 
             {/* Machined Titanium & Smoked-Glass Portal Image */}
             <motion.div
               style={{ x: portalX, y: portalY }}
-              className="relative w-[82%] h-[82%] rounded-full overflow-hidden flex items-center justify-center"
+              className="relative w-[78%] h-[78%] rounded-full overflow-hidden flex items-center justify-center"
             >
               <Image
                 src="/assets/images/contact-portal.jpg"
@@ -384,6 +355,10 @@ export default function Contact() {
                 fill
                 sizes="(max-width: 640px) 280px, (max-width: 1024px) 350px, 390px"
                 className="object-cover object-center mix-blend-lighten"
+                style={{
+                  maskImage: 'radial-gradient(closest-side at 50% 50%, #000 74%, transparent 100%)',
+                  WebkitMaskImage: 'radial-gradient(closest-side at 50% 50%, #000 74%, transparent 100%)',
+                }}
               />
 
               {/* Subtle smoked-glass inner aperture highlight */}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="720" viewBox="0 0 720 720">
+  <defs>
+    <linearGradient id="vc_pro_eco_05_core_linear-gradient-1" x1="360" y1="360" x2="484.69" y2="252.13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#132e47" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#1a2c56" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_eco_05_core_linear-gradient-2" x1="469" y1="297" x2="344.31" y2="404.87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c1d54" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#090e1d" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_eco_05_core_linear-gradient-3" x1="251" y1="360" x2="375.69" y2="467.87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#274078" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#0d162b" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_eco_05_core_linear-gradient-4" x1="240" y1="222" x2="513.33" y2="459.67" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ecf5" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#477bff"/>
+      <stop offset="0.72" stop-color="#9565ff"/>
+      <stop offset="1" stop-color="#55e6ff"/>
+    </linearGradient>
+    <linearGradient id="vc_pro_eco_05_core_linear-gradient-5" x1="302" y1="278" x2="456.64" y2="387.38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bdf4ff"/>
+      <stop offset="0.48" stop-color="#55e6ff"/>
+      <stop offset="1" stop-color="#477bff"/>
+    </linearGradient>
+  </defs>
+  <title>pro-eco-05-core.raw.svg</title>
+  <g id="vc_pro_eco_05_core_Layer_1" data-name="Layer 1">
+    <polygon points="360,224 478,292 478,428 360,496 242,428 242,292" fill="#0b1122"/>
+    <polygon points="360,234 469,297 360,360" fill="url(#vc_pro_eco_05_core_linear-gradient-1)"/>
+    <polygon points="469,297 469,423 360,360" fill="url(#vc_pro_eco_05_core_linear-gradient-2)"/>
+    <polygon points="469,423 360,486 360,360" fill="#0a1021"/>
+    <polygon points="360,486 251,423 360,360" fill="url(#vc_pro_eco_05_core_linear-gradient-3)"/>
+    <polygon points="251,423 251,297 360,360" fill="#121e3b"/>
+    <polygon points="251,297 360,234 360,360" fill="#21386c"/>
+    <path d="M360 222 L480 291 L480 429 L360 498 L240 429 L240 291 Z M360 232 L249 296 L249 424 L360 488 L471 424 L471 296 Z" fill="url(#vc_pro_eco_05_core_linear-gradient-4)" fill-rule="evenodd"/>
+    <rect x="360" y="232" width="1.5" height="256" fill="#e9ecf5" opacity="0.2"/>
+    <polygon points="249,296 250.5,295 471,423 469.5,424.5" fill="#55e6ff" opacity="0.22"/>
+    <polygon points="471,296 469.5,295 249,423 250.5,424.5" fill="#9565ff" opacity="0.22"/>
+    <polygon points="360,282 414,360 360,438 306,360" fill="#0b1630" opacity="0.9"/>
+    <polygon points="360,288 408,360 360,360" fill="#477bff" opacity="0.35"/>
+    <polygon points="360,288 312,360 360,360" fill="#55e6ff" opacity="0.45"/>
+    <path d="M360 278 L418 360 L360 442 L302 360 Z M360 288 L310 360 L360 432 L410 360 Z" fill="url(#vc_pro_eco_05_core_linear-gradient-5)" fill-rule="evenodd"/>
+    <circle cx="360" cy="360" r="14" fill="#55e6ff"/>
+    <circle cx="360" cy="360" r="7" fill="#ffffff"/>
+  </g>
+</svg>

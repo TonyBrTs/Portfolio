@@ -1,0 +1,20 @@
+[
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-portal-01-outer.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  },
+  {
+    "cmd": "file.import",
+    "params": {
+      "path": "c:\\Users\\brts2\\Desktop\\Proyectos\\Portfolio\\artcraft-sources\\vectorcraft\\pro-portal-02-inner.clean.svg",
+      "cx": 360,
+      "cy": 360,
+      "layer": "new"
+    }
+  }
+]

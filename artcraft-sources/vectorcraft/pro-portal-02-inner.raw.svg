@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <defs>
+    <linearGradient id="piGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#55E6FF"/>
+      <stop offset="50%" stop-color="#9565FF"/>
+      <stop offset="100%" stop-color="#477BFF"/>
+    </linearGradient>
+  </defs>
+  <path fill="#477BFF" fill-rule="evenodd" opacity="0.24" d="M 360.00 66.00 A 294.00 294.00 0 1 0 360.00 654.00 A 294.00 294.00 0 1 0 360.00 66.00 Z M 360.00 68.00 A 292.00 292.00 0 1 1 360.00 652.00 A 292.00 292.00 0 1 1 360.00 68.00 Z"/>
+  <path d="M 637.50 429.19 A 286.00 286.00 0 0 1 429.19 637.50 L 427.74 631.68 A 280.00 280.00 0 0 0 631.68 427.74 Z" fill="url(#piGlow)" opacity="0.9"/><circle cx="643.00" cy="360.00" r="5.5" fill="#55E6FF"/><circle cx="643.00" cy="360.00" r="2.4" fill="#FFFFFF"/><path d="M 290.81 637.50 A 286.00 286.00 0 0 1 82.50 429.19 L 88.32 427.74 A 280.00 280.00 0 0 0 292.26 631.68 Z" fill="url(#piGlow)" opacity="0.9"/><circle cx="360.00" cy="643.00" r="5.5" fill="#55E6FF"/><circle cx="360.00" cy="643.00" r="2.4" fill="#FFFFFF"/><path d="M 82.50 290.81 A 286.00 286.00 0 0 1 290.81 82.50 L 292.26 88.32 A 280.00 280.00 0 0 0 88.32 292.26 Z" fill="url(#piGlow)" opacity="0.9"/><circle cx="77.00" cy="360.00" r="5.5" fill="#55E6FF"/><circle cx="77.00" cy="360.00" r="2.4" fill="#FFFFFF"/><path d="M 429.19 82.50 A 286.00 286.00 0 0 1 637.50 290.81 L 631.68 292.26 A 280.00 280.00 0 0 0 427.74 88.32 Z" fill="url(#piGlow)" opacity="0.9"/><circle cx="360.00" cy="77.00" r="5.5" fill="#55E6FF"/><circle cx="360.00" cy="77.00" r="2.4" fill="#FFFFFF"/>
+</svg>
