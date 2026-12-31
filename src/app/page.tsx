@@ -1,24 +1,34 @@
-import About from '@/components/About';
-import Contact from '@/components/Contact';
-import Hero from '@/components/Hero';
+import About from '@/components/about/About';
+import Arsenal from '@/components/arsenal/Arsenal';
+import Contact from '@/components/contact/Contact';
+import Hero from '@/components/hero/Hero';
 import Navbar from '@/components/Navbar';
-import Portfolio from '@/components/Portfolio';
+import OpeningSequence from '@/components/opening/OpeningSequence';
+import Philosophy from '@/components/philosophy/Philosophy';
 import ScrollIndicator from '@/components/ScrollIndicator';
-import Specialties from '@/components/Specialties';
+import SelectedWorks from '@/components/works/SelectedWorks';
 
 export default function Home() {
-  const nombre = 'Anthony Barrantes Alfaro';
-
   return (
-    <main className="bg-background text-foreground">
-      <ScrollIndicator />
-      <Navbar />
+    <div className="relative min-h-screen bg-midnight text-soft-white overflow-x-clip">
+      {/* Subtle full-experience film grain overlay */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-[5] film-grain"
+      />
 
-      <Hero nombre={nombre} />
-      <About />
-      <Specialties />
-      <Portfolio />
-      <Contact nombre={nombre} />
-    </main>
+      <OpeningSequence />
+      <Navbar />
+      <ScrollIndicator />
+
+      <main id="main-content" className="relative z-10">
+        <Hero />
+        <About />
+        <Arsenal />
+        <SelectedWorks />
+        <Philosophy />
+        <Contact />
+      </main>
+    </div>
   );
 }

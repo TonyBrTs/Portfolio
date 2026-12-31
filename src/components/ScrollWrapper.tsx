@@ -1,76 +1,93 @@
 'use client';
 
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { useActiveSection } from '@/hooks/useActiveSection';
+import { useScrollProgress } from '@/hooks/useScrollProgress';
 import { motionConfig } from '@/lib/motionConfig';
 
 export default function ScrollWrapper() {
-  const { isDarkBg } = useActiveSection();
-  const [progress, setProgress] = useState(0);
-  const [isVisible, setIsVisible] = useState(false);
+  const progress = useScrollProgress();
+  const prefersReducedMotion = useReducedMotion();
+  const [isPastThreshold, setIsPastThreshold] = useState(false);
   const [isFooterVisible, setIsFooterVisible] = useState(false);
 
   const size = 48;
-  const radius = 22;
-  const stroke = 1.75;
+  const radius = 21.5;
+  const stroke = 2;
   const circumference = 2 * Math.PI * radius;
-  const offset = circumference - (progress / 100) * circumference;
+  const offset = circumference * (1 - progress);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
-
-      setProgress(pct);
-      setIsVisible(scrollTop > 400);
+    const updateVisibility = () => {
+      setIsPastThreshold(window.scrollY > 420);
     };
 
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
+    updateVisibility();
+    window.addEventListener('scroll', updateVisibility, { passive: true });
+    return () => window.removeEventListener('scroll', updateVisibility);
+  }, []);
 
-    const footerEl = document.getElementById('footer');
+  useEffect(() => {
     let footerObserver: IntersectionObserver | null = null;
-    if (footerEl) {
+    let observedFooter: HTMLElement | null = null;
+
+    const attachFooterObserver = () => {
+      const footerEl = document.getElementById('footer');
+      if (!footerEl || footerEl === observedFooter) return;
+
+      footerObserver?.disconnect();
+      observedFooter = footerEl;
       footerObserver = new IntersectionObserver(
         ([entry]) => {
           setIsFooterVisible(entry.isIntersecting);
         },
-        { threshold: 0.1 },
+        { threshold: 0.05 },
       );
       footerObserver.observe(footerEl);
-    }
+    };
+
+    attachFooterObserver();
+
+    const mutationObserver = new MutationObserver(() => {
+      attachFooterObserver();
+    });
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
 
     return () => {
-      window.removeEventListener('scroll', handleScroll);
       footerObserver?.disconnect();
+      mutationObserver.disconnect();
     };
   }, []);
 
-  const showButton = isVisible && !isFooterVisible;
+  const showButton = isPastThreshold && !isFooterVisible;
+
+  const handleBackToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? 'auto' : 'smooth',
+    });
+  };
 
   return (
     <AnimatePresence>
       {showButton && (
         <motion.div
-          className="fixed bottom-6 right-6 z-50"
-          initial={{ opacity: 0, y: 12 }}
+          className="fixed bottom-6 right-6 z-40"
+          initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 12 }}
-          transition={{ duration: motionConfig.duration.fast, ease: motionConfig.easing }}
+          exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
+          transition={{
+            duration: prefersReducedMotion ? 0 : motionConfig.duration.micro,
+            ease: motionConfig.easing,
+          }}
         >
           <button
             type="button"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            onClick={handleBackToTop}
             aria-label="Back to top"
             style={{ width: size, height: size }}
-            className={`relative flex items-center justify-center rounded-full border cursor-pointer transition-all duration-200 hover:scale-[1.03] ${
-              isDarkBg
-                ? 'bg-dark-surface border-dark-border text-white hover:border-accent-blue-dark shadow-[0_6px_20px_rgba(0,0,0,0.3)]'
-                : 'bg-surface border-border-light text-foreground hover:border-primary shadow-[0_6px_20px_rgba(21,23,29,0.08)]'
-            }`}
+            className="cursor-pointer relative flex items-center justify-center rounded-full bg-navy/90 backdrop-blur-md border border-border-subtle hover:border-electric-bright/70 text-soft-white hover:text-white shadow-[0_12px_28px_rgba(3,5,12,0.55)] transition-all duration-200 hover:scale-[1.04]"
           >
             <svg
               width={size}
@@ -78,21 +95,36 @@ export default function ScrollWrapper() {
               className="absolute inset-0 -rotate-90 pointer-events-none"
               aria-hidden="true"
             >
+              <defs>
+                <linearGradient id="scrollProgressGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stopColor="#477BFF" />
+                  <stop offset="55%" stopColor="#9565FF" />
+                  <stop offset="100%" stopColor="#55E6FF" />
+                </linearGradient>
+              </defs>
               <circle
                 cx={size / 2}
                 cy={size / 2}
                 r={radius}
                 fill="none"
-                stroke={isDarkBg ? '#7A99FF' : '#315EFB'}
+                stroke="rgba(233, 236, 245, 0.08)"
+                strokeWidth={stroke}
+              />
+              <circle
+                cx={size / 2}
+                cy={size / 2}
+                r={radius}
+                fill="none"
+                stroke="url(#scrollProgressGrad)"
                 strokeWidth={stroke}
                 strokeDasharray={circumference}
                 strokeDashoffset={offset}
                 strokeLinecap="round"
-                className="transition-[stroke-dashoffset] duration-150 ease-out"
+                className="transition-[stroke-dashoffset] duration-150 ease-out motion-reduce:transition-none"
               />
             </svg>
 
-            <ArrowUp size={18} strokeWidth={2} aria-hidden="true" className="relative z-10" />
+            <ArrowUp size={18} strokeWidth={2} aria-hidden="true" className="relative z-10 text-cyan" />
           </button>
         </motion.div>
       )}

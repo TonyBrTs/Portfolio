@@ -5,8 +5,9 @@ import {
   Blocks,
   Boxes,
   Bug,
-  CheckCircle,
+  CheckCircle2,
   Cloud,
+  Code2,
   Container,
   Cpu,
   Database,
@@ -17,79 +18,60 @@ import {
   KeyRound,
   Layers,
   Lock,
+  Radio,
   Server,
-  Shield,
+  ShieldCheck,
   Smartphone,
+  Sparkles,
   Terminal,
-  TestTube,
+  TestTube2,
   Workflow,
-  Zap,
 } from 'lucide-react';
-import type { BadgeAccent } from '@/components/ui/TechnologyBadge';
 
-const ICON_COLOR_CLASSES: Record<BadgeAccent, { light: string; dark: string }> = {
-  blue: { light: 'text-primary', dark: 'text-accent-blue-dark' },
-  violet: { light: 'text-violet', dark: 'text-accent-violet-dark' },
-  cyan: { light: 'text-cyan', dark: 'text-accent-cyan-dark' },
-  coral: { light: 'text-coral', dark: 'text-coral' },
-  lime: { light: 'text-foreground', dark: 'text-lime' },
-};
+export function getTechIcon(name: string, className = 'w-3.5 h-3.5 text-electric-bright shrink-0'): React.ReactNode {
+  const n = name.toLowerCase().trim();
 
-export function getTechIcon(
-  name: string,
-  dark = true,
-  accent: BadgeAccent = 'blue',
-): React.ReactNode {
-  const normalized = name.toLowerCase().trim();
-  const colorClass = dark ? ICON_COLOR_CLASSES[accent].dark : ICON_COLOR_CLASSES[accent].light;
-  const iconClass = `w-3.5 h-3.5 ${colorClass} shrink-0`;
+  if (n.includes('react native') || n === 'flutter') return <Smartphone className={className} aria-hidden="true" />;
+  if (n.includes('react') || n.includes('next')) return <Globe className={className} aria-hidden="true" />;
+  if (n.includes('three')) return <Boxes className={className} aria-hidden="true" />;
+  if (n.includes('typescript') || n.includes('javascript') || n === 'c++' || n === 'c#')
+    return <FileCode2 className={className} aria-hidden="true" />;
+  if (n.includes('tailwind') || n === 'css' || n === 'html') return <Layers className={className} aria-hidden="true" />;
 
-  if (normalized === 'java') return <Cpu className={iconClass} aria-hidden="true" />;
-  if (normalized === 'c++') return <FileCode2 className={iconClass} aria-hidden="true" />;
-  if (normalized === 'oop') return <Blocks className={iconClass} aria-hidden="true" />;
-  if (normalized === '.net') return <Server className={iconClass} aria-hidden="true" />;
+  if (n.includes('go') || n === 'java' || n === 'python') return <Cpu className={className} aria-hidden="true" />;
+  if (n.includes('node') || n.includes('express') || n.includes('fastify') || n.includes('.net') || n.includes('rest'))
+    return <Server className={className} aria-hidden="true" />;
+  if (n.includes('websocket')) return <Radio className={className} aria-hidden="true" />;
+  if (n.includes('graphql') || n === 'oop') return <Blocks className={className} aria-hidden="true" />;
+  if (n.includes('gemini')) return <Sparkles className={className} aria-hidden="true" />;
 
-  if (normalized === 'react native') return <Smartphone className={iconClass} aria-hidden="true" />;
-  if (normalized === 'react') return <Globe className={iconClass} aria-hidden="true" />;
-  if (normalized === 'typescript') return <FileCode2 className={iconClass} aria-hidden="true" />;
-  if (normalized === 'next.js') return <Globe className={iconClass} aria-hidden="true" />;
-  if (normalized === 'tailwind' || normalized === 'tailwindcss')
-    return <Layers className={iconClass} aria-hidden="true" />;
-  if (normalized === 'flutter') return <Smartphone className={iconClass} aria-hidden="true" />;
-  if (normalized === 'mobile ui') return <Layers className={iconClass} aria-hidden="true" />;
-  if (normalized === 'app publishing') return <Globe className={iconClass} aria-hidden="true" />;
+  if (
+    n.includes('postgres') ||
+    n.includes('sql') ||
+    n.includes('mongo') ||
+    n.includes('snowflake') ||
+    n.includes('supabase') ||
+    n.includes('redis')
+  ) {
+    return <Database className={className} aria-hidden="true" />;
+  }
 
-  if (normalized === 'sql') return <Database className={iconClass} aria-hidden="true" />;
-  if (normalized === 'nosql') return <Database className={iconClass} aria-hidden="true" />;
-  if (normalized === 'mongodb') return <Database className={iconClass} aria-hidden="true" />;
-  if (normalized === 'postgresql') return <Database className={iconClass} aria-hidden="true" />;
-  if (normalized === 'redis') return <Database className={iconClass} aria-hidden="true" />;
+  if (n.includes('jest') || n.includes('vitest')) return <TestTube2 className={className} aria-hidden="true" />;
+  if (n.includes('cypress')) return <Bug className={className} aria-hidden="true" />;
+  if (n.includes('test') || n.includes('qa') || n.includes('zod'))
+    return <CheckCircle2 className={className} aria-hidden="true" />;
+  if (n.includes('oauth') || n.includes('jwt')) return <KeyRound className={className} aria-hidden="true" />;
+  if (n.includes('owasp')) return <ShieldCheck className={className} aria-hidden="true" />;
+  if (n.includes('security')) return <Lock className={className} aria-hidden="true" />;
 
-  if (normalized === 'aws') return <Cloud className={iconClass} aria-hidden="true" />;
-  if (normalized === 'docker') return <Container className={iconClass} aria-hidden="true" />;
-  if (normalized === 'kubernetes') return <Boxes className={iconClass} aria-hidden="true" />;
-  if (normalized === 'ci/cd') return <Workflow className={iconClass} aria-hidden="true" />;
+  if (n === 'git') return <FolderGit2 className={className} aria-hidden="true" />;
+  if (n === 'github') return <GitBranch className={className} aria-hidden="true" />;
+  if (n.includes('docker')) return <Container className={className} aria-hidden="true" />;
+  if (n.includes('kubernetes')) return <Boxes className={className} aria-hidden="true" />;
+  if (n.includes('aws') || n.includes('vercel')) return <Cloud className={className} aria-hidden="true" />;
+  if (n.includes('ci/cd') || n.includes('agile') || n.includes('scrum'))
+    return <Workflow className={className} aria-hidden="true" />;
 
-  if (normalized === 'git') return <FolderGit2 className={iconClass} aria-hidden="true" />;
-  if (normalized === 'github') return <GitBranch className={iconClass} aria-hidden="true" />;
-  if (normalized === 'agile') return <Workflow className={iconClass} aria-hidden="true" />;
-  if (normalized === 'scrum') return <CheckCircle className={iconClass} aria-hidden="true" />;
-
-  if (normalized === 'jest') return <TestTube className={iconClass} aria-hidden="true" />;
-  if (normalized === 'cypress') return <Bug className={iconClass} aria-hidden="true" />;
-  if (normalized.includes('unit')) return <CheckCircle className={iconClass} aria-hidden="true" />;
-  if (normalized.includes('e2e')) return <CheckCircle className={iconClass} aria-hidden="true" />;
-
-  if (normalized === 'rest') return <Server className={iconClass} aria-hidden="true" />;
-  if (normalized === 'graphql') return <Blocks className={iconClass} aria-hidden="true" />;
-  if (normalized === 'websockets') return <Zap className={iconClass} aria-hidden="true" />;
-  if (normalized === 'microservices') return <Boxes className={iconClass} aria-hidden="true" />;
-  if (normalized === 'node.js') return <Server className={iconClass} aria-hidden="true" />;
-
-  if (normalized === 'oauth') return <KeyRound className={iconClass} aria-hidden="true" />;
-  if (normalized === 'jwt') return <KeyRound className={iconClass} aria-hidden="true" />;
-  if (normalized === 'cryptography') return <Lock className={iconClass} aria-hidden="true" />;
-  if (normalized === 'owasp') return <Shield className={iconClass} aria-hidden="true" />;
-
-  return <Terminal className={iconClass} aria-hidden="true" />;
+  if (n.includes('code')) return <Code2 className={className} aria-hidden="true" />;
+  return <Terminal className={className} aria-hidden="true" />;
 }
